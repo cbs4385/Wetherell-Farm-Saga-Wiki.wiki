@@ -17,4 +17,6 @@ Everything that saves you time, steps or energy on the farm. Many are crafted by
 | Tool energy | Tool upgrades (Copper, Iron, Gold) use less energy | [Upgrades](Upgrades) |
 | Energy | Energy upgrades (1500g, 4000g, 9000g) and [Food](Food) | [Upgrades](Upgrades) |
 
+Pages under Chore Aids: [Sprinklers](Sprinklers), [Scarecrows](Scarecrows), [Fertilizer](Fertilizer), [Animal Feeding](Animal-Feeding), [Artisan Machines](Artisan-Machines), [Storage and Spoilage](Storage-and-Spoilage).
+
 Tip: **holding an action button repeats it**, which saves a lot of tapping when tilling, watering or harvesting.

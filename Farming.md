@@ -10,7 +10,7 @@ There are 24 field crops for spring, summer and fall (five grow in two seasons),
 Harvests come in Normal, Silver, Gold and Iridium quality, driven by your Farming level and [fertilizer](Fertilizer).
 
 ## Helpers
-Fertilizer, [sprinklers](Sprinklers) (three tiers), scarecrows (to keep the crows off) and the greenhouse are unlockables ([Recipes and Crafting](Recipes-and-Crafting), [Upgrades](Upgrades)).
+Fertilizer, [sprinklers](Sprinklers) (three tiers; see [Chore Aids](Chore-Aids)), scarecrows (to keep the crows off) and the greenhouse are unlockables ([Recipes and Crafting](Recipes-and-Crafting), [Upgrades](Upgrades)).
 
 ## Animals
 Build a coop (chickens, ducks, rabbits) or a barn (cows, goats, sheep) with the carpenter, then feed and pet your animals daily for products. Feed chests, a trough and an auto-feeder upgrade reduce the chores. See [Animals](Animals).

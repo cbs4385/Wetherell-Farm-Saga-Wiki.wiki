@@ -4,7 +4,7 @@ Welcome to the player wiki for **Wetherell Farm Saga**, a cozy farming and life 
 
 ## Start here
 - [Getting Started](Getting-Started): your first days on the farm
-- [Farming](Farming), [Sprinklers](Sprinklers) and the [Crops](Crops) list
+- [Farming](Farming) and the [Crops](Crops) list
 - [Villagers](Villagers), the [Gift Guide](Gift-Guide) and the [Calendar](Calendar)
 - [Recipes and Crafting](Recipes-and-Crafting)
 - [Chore Aids](Chore-Aids): sprinklers, scarecrows, fertilizer, auto-feeders, storage
