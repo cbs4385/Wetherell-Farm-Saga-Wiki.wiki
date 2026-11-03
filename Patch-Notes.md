@@ -1,0 +1,116 @@
+# Patch Notes
+
+Player-facing changes from version 0.27.0 on. Story spoilers are left out of this list.
+
+## 0.29.2
+
+- **Sleeping:** you are visible in the bed when you wake up, with the cat.
+- **Crafting:** when the supplies for a recipe run out, crafting stops and says so; it no longer moves on to another recipe.
+- **Recipes:** "any fish" takes every fish, "any sea fish" and "any pond fish" their own waters; the same for the other "any" ingredients. Quality never stops an ingredient being used.
+- **Quality:** jars, kegs and smokers make better goods from better ingredients.
+- **Machines:** an empty jar, keg, churn, smoker, furnace or prep board goes into your backpack with the mallet; one with a batch inside is still carried in your hands.
+
+## 0.29.1
+
+- **Food:** the morning summary says which food went off.
+- **Food:** the bed warns when food will spoil tonight; "Not yet" lets you stay up.
+- **Food:** from 9 in the evening a prompt lists food that will spoil overnight; you can carry on playing and it asks again before you pass out.
+- **Food:** food on its last day has a warning mark on the item bar and in the backpack.
+- **Food:** raw fish keep three days instead of two.
+- **Shops:** shops with many items group their stock into tabs.
+
+## 0.29.0
+
+- **Mine:** new floors: from 64x40 up to 128x64 tiles, several screens wide, with a different look by depth: timbered drifts, natural caverns, mixed workings and the Old Works galleries.
+- **Mine:** the way up and the lift are in a chamber at the west end; the way down is in the far east; every floor has side branches, dead ends and loops.
+- **Mine:** the warden's floor is a large open cavern.
+- **Mine:** only the outer faces of rock are drawn; rock with rock all round is not.
+- **Mine:** walls can be dug with the pickaxe for stone, and sometimes ore; holding the button keeps digging. The outer edge, the stairs, the lift and the warden's floor cannot be dug.
+- **Mine:** dug rock stays dug for the rest of the trip, also after a save and load.
+- **Mine:** more ore and monsters on the bigger floors; monsters far from you wait until you come near.
+- **Interface:** the hover label moves above the pointer when it would cover a button or run off the bottom of the screen.
+
+## 0.28.0
+
+- **Kitchen:** the cookbook has tabs by category (13, on three rows).
+- **Recipes:** five cookbooks to find and buy; you start knowing about three quarters of the dishes; the rest are learned from books and story moments.
+- **Recipes:** a row that cannot be made says why (not learned, skill too low, wrong station, missing ingredients, backpack full, spoiled ingredient).
+- **Stations:** stove, oven, prep board, butter churn and smoker, each with its own recipes.
+- **Cooking:** every dish takes time; ovens, stocks and smoking work unattended and are collected later.
+- **Food:** fresh, stale and spoiled; stale food is marked and worth less; spoiled food goes to the compost.
+- **Storage:** root cellar, icebox, refrigerator and freezer keep food longer.
+- **Food:** about 55 new recipes and 60 new items: pasta, sauces and stocks, breakfast, desserts, sandwiches, pizza, roasts, smoked and dried goods, and meat alternatives made from plants at the cozy level.
+- **Sound:** recorded kitchen sounds for cutting, kneading, pouring, stirring, sizzling, the oven door, the churn, the smoker, cold-store doors, spoiled food and a finished dish.
+- **Options:** 2560x1600 added to the resolution choices.
+
+## 0.27.7
+
+- **Boat:** your rowboat points the way you row, and you sit at the oars facing the stern; boarding says so.
+- **Neighbours:** the gossip page shows its controls and scrolls with the keyboard on pages with nothing to focus.
+- **Alarm clock:** stands beside the bed at half size; the chime plays only when you wake and is remembered between sessions.
+- **Sea:** nobody on foot is sent to, or left in, the sea; a save made in the water loads on the shore.
+
+## 0.27.6
+
+- **Neighbours:** ask any villager "What do you like?" from one heart; each answers in their own voice. The gift page says it counts from this version, and everyday gifts to the same villager pay less within two weeks.
+- **Story clues:** the red umbrella and the scrap of music on the green can be examined, and the villagers who are looking for them can be told.
+- **Crafting:** the cursor goes to the top of what you can still make after a craft; the forager plate says what it takes; jar, keg and furnace recipes are listed and explained; new help topics for jars, jam, pickles, wheat and flour; grinding takes 30 minutes; Pastures help is split into readable parts.
+- **Time:** fishing and reading time scale with the day length; the Options row explains it.
+- **Torches:** the warning is for your last torch; a low-supply count shows when a torch lights.
+- **Farm animals:** each is named once, when you place it.
+- **Alarm clock:** stands next to the bed in new games, half its old size; the list opens on the time that is set; the chime never repeats across a restart. A clock you have not moved moves with the new layout.
+- **Furniture:** the wall clock, sampler, banner, shelf and the dining table go into your backpack; a walkable flagstone path can be made.
+- **Sound:** sleeping coop and barn sounds, snoring and the wind are recorded and audible.
+- **HUD and menus:** the tiredness bar is always shown; hearts on the Neighbours page are hearts; the cellar door is drawn larger.
+- **Characters:** villager portraits are back to the earlier, more distinct faces for ten villagers.
+
+## 0.27.5
+
+- **Farm animals:** each is named once, when you place it; using it again no longer opens a rename window.
+
+## 0.27.4
+
+- **Walls:** every building's back corners join up: the side wall's top edge now carries over the end of the north wall.
+
+## 0.27.3
+
+- **Farmhouse walls:** the living room's west wall joins the study wall with no break at the corner.
+
+## 0.27.2
+
+- **The welcome supper** is in your farmhouse, with a seat for every guest, and no long silent wait for the pickles.
+- **Dialogue** text scrolls beside the portrait and the choices sit in their own area below, so long text (the bookcase) no longer spills out.
+- **Crafting** has tabs (Cooking, Bread, Preserves, Brewing, Tools, Furniture), and the list keeps your place after each craft.
+- **New recipes:** breads, strawberry and raspberry jam, and jams from other fruit. New raspberry and gooseberry crops, and wild strawberries and elderberries to forage.
+- **Set small things down** on tables, shelves and counters, one to a tile.
+- **Every wall picture and decoration** can be moved, including the paintings in the farmhouse.
+- **Things draw in the right order** as you and the villagers walk behind and in front of objects.
+- **Walls** join where a partition meets the end of a wall.
+- **Sitting** villagers and you face the way the seat faces.
+- **Your cat** picks a name when it adopts you, kept for the rest of the game.
+- **Pets** follow you through doors and are on the bed when you wake at home.
+- **Naming a farm animal** shows its current name, and backing out keeps it.
+- **Dock lamps** use the village lamp.
+
+## 0.27.1
+
+- **A bell chime plays when you wake** after sleeping or passing out (not on a new game or a load), and the alarm clock in the farmhouse sets when you wake (06:00 to 10:00).
+- **Farm animals sound real** now, villagers snore softly in their beds, and the coop and barn breathe at night.
+- **Fishing pays slower:** the same fish sold again in a day fetch less, and deep-sea fish are worth less. Fish dishes take only common fish.
+- **Recipes fixed:** dishes now sell for more than their ingredients, the forager plate takes plain forage, the walker's sandwich needs flour, and corn makes two meals of cornmeal.
+- **Rabbit and sheep wool** make rugs and armchairs.
+- **The Neighbours page lists the gifts** you have given each villager and what they did for hearts, from this version on.
+- **The calendar** is darker and easier on the eyes, and marks today and event days without relying on colour.
+- **The adopted dog** follows you in the farmhouse and steps out of your way.
+- **Bookshelves:** take a book down and read. The shelf by the bed can be reached.
+- **Dock lamps** glow at night.
+- **Pad:** A no longer looks at the next hotbar row when you have nothing to use.
+
+## 0.27.0 (2026-10-29)
+
+- **Seven odd objects** to find: in a chest deep in the mine, on the lake, in the woods, in the Old Meetinghouse, in the farmhouse, and from a friend you have come to trust.
+- **Examine** an object to read what it holds; the journal has a page for the ones you have found.
+- **Display** them in the farmhouse or on the farm; each answers when you use it.
+- **Two new sounds** go with them.
+- **Hazel and Dr. Penn** have something to say about what you find.
+- **A quest,** optional, follows the objects and rewards nothing.

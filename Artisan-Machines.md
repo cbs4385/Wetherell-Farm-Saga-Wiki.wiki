@@ -1,6 +1,6 @@
 # Artisan Machines
 
-Machines work in world time (they keep going while you do other chores) and show a ready badge when finished. All are crafted by hand, and some can also be bought. See [Recipes and Crafting](Recipes-and-Crafting) for what each makes.
+Machines work in world time (they keep going while you do other chores) and show a ready badge when finished. All are crafted by hand, and some can also be bought. Jars, kegs and smokers make better goods from better-quality ingredients. See [Recipes and Crafting](Recipes-and-Crafting) for what each makes.
 
 | | Machine | What it does | Cost |
 |---|---|---|---|

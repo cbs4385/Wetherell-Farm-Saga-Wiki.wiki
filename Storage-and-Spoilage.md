@@ -1,6 +1,6 @@
 # Storage and Spoilage
 
-Food goes off. A warning appears at night listing what will spoil, and spoiled food cannot be eaten or sold; three pieces make compost ([Fertilizer](Fertilizer)). Keep food cold, or cook, sell or ship it first.
+Food is **fresh**, then **stale** (marked, and worth less), then **spoiled**. Raw fish keep three days. Food on its last day shows a warning mark on the item bar and in the backpack. From 9 in the evening a prompt lists food that will spoil overnight, and the bed warns you too ("Not yet" lets you stay up); the morning summary says what went off. Spoiled food cannot be eaten or sold; three pieces make compost ([Fertilizer](Fertilizer)). Keep food cold, or cook, sell or ship it first.
 
 | | Storage | Capacity | Effect | Cost |
 |---|---|---|---|---|
@@ -12,6 +12,6 @@ Food goes off. A warning appears at night listing what will spoil, and spoiled f
 | <img src="images/item-machine-toolrack.png" width="24" alt=""> | Tool Rack | 12 slots | Hangs your tools; open it to take or put back | - |
 
 ## Builder's mallet (hammer)
-The hammer lifts a building, the bed, the kitchen, the shipping bin, a chest, a machine, a fence or a piece of furniture so you can put it down somewhere else. Swing it at the thing, then swing again where it should go. Empty a chest before picking it up. See [Tools](Tools).
+The hammer lifts a building, the bed, the kitchen, the shipping bin, a chest, a machine, a fence or a piece of furniture so you can put it down somewhere else. Swing it at the thing, then swing again where it should go. An empty jar, keg, churn, smoker, furnace or prep board goes straight into your backpack; one with a batch inside is carried in your hands. Empty a chest before picking it up. See [Tools](Tools).
 
 Back to [Chore Aids](Chore-Aids).

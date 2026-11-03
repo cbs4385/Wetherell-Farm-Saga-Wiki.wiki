@@ -25,6 +25,7 @@
 - [Upgrades](Upgrades)
 - [Calendar](Calendar)
 - [Weather](Weather)
+- [Patch Notes](Patch-Notes)
 
 **Items**
 [Seeds](Seeds) · [Crop Items](Crop-Items) · [Foraging](Foraging) · [Fish](Fish) · [Food](Food) · [Artisan Goods](Artisan-Goods) · [Resources](Resources) · [Tools](Tools) · [Machines](Machines) · [Furniture](Furniture) · [Animals](Animals) · [Fertilizer](Fertilizer) · [Cookbooks](Cookbooks) · [Misc](Miscellaneous-Items)

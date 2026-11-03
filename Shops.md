@@ -1,6 +1,6 @@
 # Shops
 
-Shops keep hours and a weekly day off, staggered so something is always open. A closed door is locked and its note gives the hours.
+Shops with many items group their stock into tabs (for example Seeds, Saplings, Animals, Cookbooks, Pantry, Supplies and Furniture at the general store). Shops keep hours and a weekly day off, staggered so something is always open. A closed door is locked and its note gives the hours.
 
 | Shop | Hours | Day off |
 |---|---|---|
