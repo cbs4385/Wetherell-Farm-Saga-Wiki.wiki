@@ -3,6 +3,7 @@
 **Guides**
 - [Getting Started](Getting-Started)
 - [Farming](Farming)
+- [Sprinklers](Sprinklers)
 - [Skills](Skills)
 - [Fishing](Fishing)
 - [Mining](Mining)
