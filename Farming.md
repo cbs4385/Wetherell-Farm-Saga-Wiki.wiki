@@ -1,0 +1,21 @@
+# Farming
+
+## Soil and watering
+A tile goes untilled, then tilled, then watered, and watering resets each night. A crop advances one stage per watered day; rain waters everything.
+
+## Crops
+There are 24 field crops for spring, summer and fall (five grow in two seasons), plus four fruit trees, one per season (cherry, peach, apple, persimmon). Winter has no field crops; the greenhouse grows any crop in any season. Some crops regrow for several harvests. See [Crops](Crops).
+
+## Quality
+Harvests come in Normal, Silver, Gold and Iridium quality, driven by your Farming level and [fertilizer](Fertilizer).
+
+## Helpers
+Fertilizer, tiered sprinklers, scarecrows (to keep the crows off) and the greenhouse are unlockables ([Recipes and Crafting](Recipes-and-Crafting), [Upgrades](Upgrades)).
+
+## Animals
+Build a coop (chickens, ducks, rabbits) or a barn (cows, goats, sheep) with the carpenter, then feed and pet your animals daily for products. Feed chests, a trough and an auto-feeder upgrade reduce the chores. See [Animals](Animals).
+
+**Pastures.** Fence a field beside a coop or barn. Animals go out in the morning, graze (one grass cell a day for a chicken, duck or rabbit, two for goats and sheep, four for a cow), and return at dusk. Grazed ground turns to bare dirt and the grass returns after about three days or when reseeded. No grazing in winter.
+
+## Clearing land
+Trees, weeds, stones and stumps clear with your tools and slowly regrow.
