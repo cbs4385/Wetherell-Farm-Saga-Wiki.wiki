@@ -8,3 +8,7 @@ Fishing is a timing mini-game. There are about 35 species, found in the ocean, p
 - Fishing records are tracked, and the summer fishing contest is on Summer 11 ([Calendar](Calendar)).
 
 Full list: [Fish](Fish).
+
+## Bait and cages
+- **Bait** is used up on a cast: fish bite sooner and the green zone is wider. Buy it at the fish stall or make your own.
+- **Crayfish cages** catch while you do other chores; see [Artisan Machines](Artisan-Machines).

@@ -3,6 +3,7 @@
 **Guides**
 - [Getting Started](Getting-Started)
 - [Farming](Farming)
+- [Chore Aids](Chore-Aids)
 - [Sprinklers](Sprinklers)
 - [Skills](Skills)
 - [Fishing](Fishing)

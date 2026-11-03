@@ -21,4 +21,4 @@ Sprinklers only water **tilled** tiles, so the question is how many tilled tiles
 
 Layout tip: tile your crops in 5x5 blocks with a Quality Sprinkler in the middle (24 crops each), or 7x7 blocks with a Gold Sprinkler (48 each). Coverage areas can overlap, so edges are no problem.
 
-Back to [Farming](Farming), [Recipes and Crafting](Recipes-and-Crafting).
+Back to [Chore Aids](Chore-Aids), [Farming](Farming), [Recipes and Crafting](Recipes-and-Crafting).
