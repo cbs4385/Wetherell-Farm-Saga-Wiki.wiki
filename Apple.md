@@ -1,5 +1,7 @@
 # Apple
 
+<img src="images/item-crop-tree-apple.png" width="64" alt="">
+
 A ripe apple from your own tree.
 
 | | |

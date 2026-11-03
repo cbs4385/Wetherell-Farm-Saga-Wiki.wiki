@@ -1,5 +1,7 @@
 # Potato
 
+<img src="images/item-crop-potato.png" width="64" alt="">
+
 A fresh potato.
 
 | | |

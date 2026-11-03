@@ -1,5 +1,7 @@
 # Bram Hollis
 
+<img src="images/npc-bram.png" width="128" alt="">
+
 **Role.** Village blacksmith and tool upgrader (closed Mondays). Juno is his apprentice.
 
 **Personality.** Gruff, economical and apparently unimpressed.

@@ -1,5 +1,7 @@
 # Corn
 
+<img src="images/item-crop-corn.png" width="64" alt="">
+
 A fresh corn.
 
 | | |

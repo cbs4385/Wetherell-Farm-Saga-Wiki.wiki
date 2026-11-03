@@ -1,5 +1,7 @@
 # Dorian Lake
 
+<img src="images/npc-dorian.png" width="128" alt="">
+
 **Role.** Forages in the forest all day and rents the cottage behind the carpenter's. No shop.
 
 **Personality.** Quiet, watchful and brief.

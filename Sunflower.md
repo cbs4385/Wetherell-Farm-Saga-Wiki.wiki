@@ -1,5 +1,7 @@
 # Sunflower
 
+<img src="images/item-crop-sunflower.png" width="64" alt="">
+
 A fresh sunflower.
 
 | | |

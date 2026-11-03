@@ -1,5 +1,7 @@
 # Wheat
 
+<img src="images/item-crop-wheat.png" width="64" alt="">
+
 A fresh wheat.
 
 | | |

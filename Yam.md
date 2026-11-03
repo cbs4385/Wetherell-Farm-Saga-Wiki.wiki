@@ -1,5 +1,7 @@
 # Yam
 
+<img src="images/item-crop-yam.png" width="64" alt="">
+
 A fresh yam.
 
 | | |

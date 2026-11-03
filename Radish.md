@@ -1,5 +1,7 @@
 # Radish
 
+<img src="images/item-crop-radish.png" width="64" alt="">
+
 A fresh radish.
 
 | | |

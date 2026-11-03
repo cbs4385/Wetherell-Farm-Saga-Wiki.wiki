@@ -1,5 +1,7 @@
 # Dr. Odalys Penn
 
+<img src="images/npc-odalys.png" width="128" alt="">
+
 **Role.** The clinic's doctor, with Elara as nurse (closed Saturdays).
 
 **Personality.** Formal, brisk and precise; the person you are slightly afraid to disappoint.

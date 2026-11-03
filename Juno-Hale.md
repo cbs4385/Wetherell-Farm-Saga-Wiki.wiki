@@ -1,5 +1,7 @@
 # Juno Hale
 
+<img src="images/npc-juno.png" width="128" alt="">
+
 **Role.** Bram's apprentice at the forge; does the fine work (clasps, hinges, jewellery).
 
 **Personality.** Cheerful, fast and covered in soot; talks while she hammers.

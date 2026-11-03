@@ -1,5 +1,7 @@
 # Beet
 
+<img src="images/item-crop-beet.png" width="64" alt="">
+
 A fresh beet.
 
 | | |

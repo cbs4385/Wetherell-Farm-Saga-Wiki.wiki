@@ -1,5 +1,7 @@
 # Elara Finch
 
+<img src="images/npc-elara.png" width="128" alt="">
+
 **Role.** The clinic's nurse (closed Saturdays). The first villager to knock on the farmhouse door.
 
 **Personality.** Bright, bubbly and quick with a joke and a bandage.

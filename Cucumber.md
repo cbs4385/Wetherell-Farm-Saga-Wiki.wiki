@@ -1,5 +1,7 @@
 # Cucumber
 
+<img src="images/item-crop-cucumber.png" width="64" alt="">
+
 A fresh cucumber.
 
 | | |

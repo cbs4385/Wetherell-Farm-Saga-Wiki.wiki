@@ -1,5 +1,7 @@
 # Strawberry
 
+<img src="images/item-crop-strawberry.png" width="64" alt="">
+
 A fresh strawberry.
 
 | | |

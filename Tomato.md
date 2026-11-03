@@ -1,5 +1,7 @@
 # Tomato
 
+<img src="images/item-crop-tomato.png" width="64" alt="">
+
 A fresh tomato.
 
 | | |

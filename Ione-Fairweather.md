@@ -1,5 +1,7 @@
 # Ione Fairweather
 
+<img src="images/npc-ione.png" width="128" alt="">
+
 **Role.** Looks after the library; Hazel helps (closed Saturdays).
 
 **Personality.** Gentle, precise and quietly amused.

@@ -1,5 +1,7 @@
 # Melon
 
+<img src="images/item-crop-melon.png" width="64" alt="">
+
 A fresh melon.
 
 | | |

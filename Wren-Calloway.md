@@ -1,5 +1,7 @@
 # Wren Calloway
 
+<img src="images/npc-wren.png" width="128" alt="">
+
 **Role.** Runs the saloon (open from noon, closed Tuesdays). Pours, hosts and listens.
 
 **Personality.** The warm centre of the village: leans on the bar, remembers every order and offers a seat by the fire.

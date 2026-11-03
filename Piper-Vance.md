@@ -1,5 +1,7 @@
 # Piper Vance
 
+<img src="images/npc-piper.png" width="128" alt="">
+
 **Role.** Plays the fiddle at the saloon most evenings from about seven.
 
 **Personality.** Charismatic, quick and a little vain about her playing.

@@ -1,5 +1,7 @@
 # Onion
 
+<img src="images/item-crop-onion.png" width="64" alt="">
+
 A fresh onion.
 
 | | |

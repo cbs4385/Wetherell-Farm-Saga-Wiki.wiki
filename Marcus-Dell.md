@@ -1,5 +1,7 @@
 # Marcus Dell
 
+<img src="images/npc-marcus.png" width="128" alt="">
+
 **Role.** The village carpenter: barns, coops, greenhouses, shelves (closed Wednesdays). His husky is Sawdust.
 
 **Personality.** Solid, patient and unhurried.

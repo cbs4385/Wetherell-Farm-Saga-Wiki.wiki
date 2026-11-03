@@ -1,5 +1,7 @@
 # Blueberry
 
+<img src="images/item-crop-blueberry.png" width="64" alt="">
+
 A fresh blueberry.
 
 | | |

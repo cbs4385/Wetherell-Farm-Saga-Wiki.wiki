@@ -1,5 +1,7 @@
 # Persimmon
 
+<img src="images/item-crop-tree-persimmon.png" width="64" alt="">
+
 A ripe persimmon from your own tree.
 
 | | |

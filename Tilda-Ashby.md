@@ -1,5 +1,7 @@
 # Tilda Ashby
 
+<img src="images/npc-tilda.png" width="128" alt="">
+
 **Role.** Runs the general store: seeds, backpacks and gossip (open nine to five, closed Sundays). The first villager you meet.
 
 **Personality.** Warm, motherly and brisk. She sells you the right seed before you ask.

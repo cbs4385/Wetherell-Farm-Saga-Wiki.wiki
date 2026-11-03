@@ -1,5 +1,7 @@
 # Kale
 
+<img src="images/item-crop-kale.png" width="64" alt="">
+
 A fresh kale.
 
 | | |

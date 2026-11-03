@@ -1,5 +1,7 @@
 # Pumpkin
 
+<img src="images/item-crop-pumpkin.png" width="64" alt="">
+
 A fresh pumpkin.
 
 | | |

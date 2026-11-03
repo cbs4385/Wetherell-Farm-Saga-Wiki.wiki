@@ -1,5 +1,7 @@
 # Raspberry
 
+<img src="images/item-crop-raspberry.png" width="64" alt="">
+
 A tart, soft berry from your own canes.
 
 | | |

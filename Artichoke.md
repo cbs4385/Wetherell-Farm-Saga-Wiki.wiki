@@ -1,5 +1,7 @@
 # Artichoke
 
+<img src="images/item-crop-artichoke.png" width="64" alt="">
+
 A fresh artichoke.
 
 | | |

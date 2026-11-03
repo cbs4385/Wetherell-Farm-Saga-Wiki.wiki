@@ -1,5 +1,7 @@
 # Pepper
 
+<img src="images/item-crop-pepper.png" width="64" alt="">
+
 A fresh pepper.
 
 | | |

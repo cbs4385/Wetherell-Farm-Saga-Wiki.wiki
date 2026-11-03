@@ -1,5 +1,7 @@
 # Eggplant
 
+<img src="images/item-crop-eggplant.png" width="64" alt="">
+
 A fresh eggplant.
 
 | | |

@@ -1,5 +1,7 @@
 # Parsnip
 
+<img src="images/item-crop-parsnip.png" width="64" alt="">
+
 A fresh parsnip.
 
 | | |

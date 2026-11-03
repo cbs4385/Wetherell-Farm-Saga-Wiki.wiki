@@ -1,5 +1,7 @@
 # Peach
 
+<img src="images/item-crop-tree-peach.png" width="64" alt="">
+
 A ripe peach from your own tree.
 
 | | |

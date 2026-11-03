@@ -1,5 +1,7 @@
 # Hops
 
+<img src="images/item-crop-hops.png" width="64" alt="">
+
 A fresh hops.
 
 | | |

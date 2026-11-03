@@ -1,5 +1,7 @@
 # Spinach
 
+<img src="images/item-crop-spinach.png" width="64" alt="">
+
 A fresh spinach.
 
 | | |

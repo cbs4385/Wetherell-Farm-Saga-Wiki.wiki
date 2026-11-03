@@ -1,5 +1,7 @@
 # Gooseberry
 
+<img src="images/item-crop-gooseberry.png" width="64" alt="">
+
 A pale green berry, sharp until it is cooked.
 
 | | |

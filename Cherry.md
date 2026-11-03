@@ -1,5 +1,7 @@
 # Cherry
 
+<img src="images/item-crop-tree-cherry.png" width="64" alt="">
+
 A ripe cherry from your own tree.
 
 | | |

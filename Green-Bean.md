@@ -1,5 +1,7 @@
 # Green Bean
 
+<img src="images/item-crop-greenbean.png" width="64" alt="">
+
 A fresh green bean.
 
 | | |

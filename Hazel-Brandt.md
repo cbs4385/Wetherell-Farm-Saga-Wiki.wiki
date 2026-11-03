@@ -1,5 +1,7 @@
 # Hazel Brandt
 
+<img src="images/npc-hazel.png" width="128" alt="">
+
 **Role.** Helps Ione at the library (closed Saturdays). Shelves, repairs spines and keeps the returns ledger.
 
 **Personality.** Quiet and slightly flustered; speaks in a near-whisper in the library.
