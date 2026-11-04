@@ -2,6 +2,12 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.4
+
+- **Chests:** Sort combines food of the same kind and quality into one stack, with the average freshness.
+- **Help Wanted:** a request for jam takes any jam; the same for eggs, milk, wool, pickles and cheese, in quests and the Meetinghouse too.
+- **Menus:** Up from the top row of Crafting and Help goes to the menu tabs.
+
 ## 0.29.3
 
 - **Options:** a "Food spoils" switch in Options > Gameplay.

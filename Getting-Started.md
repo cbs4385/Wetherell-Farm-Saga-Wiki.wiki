@@ -22,7 +22,7 @@ Energy starts at 270 and can be upgraded; health is 100. Tools cost energy (hoe 
 6. Look at the [Clock Tower](Clock-Tower), your long project.
 
 ## Controls and comfort
-Keyboard and mouse and gamepad (Steam Deck friendly) work for every screen, with full rebinding. **Holding an action button repeats it.** Options include text size, a colourblind palette, reduced flashes, dialogue speed, a high-contrast theme, a dyslexia-friendly font the [horror intensity](Horror-Setting) and **Food spoils** (on by default; see [Storage and Spoilage](Storage-and-Spoilage)).
+Keyboard and mouse and gamepad (Steam Deck friendly) work for every screen, with full rebinding. **Holding an action button repeats it.** In the Crafting and Help screens, Up from the top row moves to the menu tabs. Options include text size, a colourblind palette, reduced flashes, dialogue speed, a high-contrast theme, a dyslexia-friendly font the [horror intensity](Horror-Setting) and **Food spoils** (on by default; see [Storage and Spoilage](Storage-and-Spoilage)).
 
 On a **new game**, after you pick a save slot, a screen asks how much horror you want (Off, Mild or Full, nothing preselected); you can change it later in Options.
 
