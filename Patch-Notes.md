@@ -1,6 +1,28 @@
 # Patch Notes
 
-Player-facing changes from version 0.27.0 on. Story spoilers are left out of this list.
+Player-facing changes from version 0.27.0 on.
+
+## 0.29.3
+
+- **Options:** a "Food spoils" switch in Options > Gameplay.
+- **New game:** after you pick a save slot, a screen asks how much horror you want: Off, Mild or Full.
+- **Horror:** at dusk a dark figure may stand at the fence with a lantern lit in the field; the farmhouse door is open the next morning.
+- **Horror:** some mornings the window is open, there are footprints to the barn, or an animal faces the wall.
+- **Horror:** at midday the birds and music may stop and the villagers out of doors turn to face the wood.
+- **Horror:** a villager may say exactly what they said three days ago.
+- **Horror:** at dusk the Keepers stand watching and turn to face you.
+- **Horror:** cooked food may be left on your porch.
+- **Wards:** a ward lasts one night or one outing; it ends at dawn or when you leave the map.
+- **Horror:** a Keeper may repeat their opening line, or say something that was never said.
+- **Horror:** at high dread a Keeper's portrait decays while they speak, with a burst of static; afterwards they ask if you are alright.
+- **Horror:** the static can carry a hint toward the rituals.
+- **Horror:** the ring of woods may greet you twice, the clock may stutter back an hour, and a fish may be caught twice.
+- **Horror:** the Machine's glass may show a price early or say "you came back".
+- **Horror:** your reflection in the window or the pond may lag, then turn toward the trees.
+- **Horror:** a villager may stand at the tree line as well as on their rounds; a journal page may be written about a day not yet lived; the festival music may repeat.
+- **Horror:** the newcomer Keepers speak these lines too.
+- **Horror:** Mild shows the quiet forms; Full shows all of it; Off shows none.
+- **High contrast:** the horror choice screen reads in the high-contrast theme.
 
 ## 0.29.2
 
@@ -49,11 +71,16 @@ Player-facing changes from version 0.27.0 on. Story spoilers are left out of thi
 - **Neighbours:** the gossip page shows its controls and scrolls with the keyboard on pages with nothing to focus.
 - **Alarm clock:** stands beside the bed at half size; the chime plays only when you wake and is remembered between sessions.
 - **Sea:** nobody on foot is sent to, or left in, the sea; a save made in the water loads on the shore.
+- **Fishing:** all aberrant fish count as one kind at the fish market (one at full price, two at half, the rest at a fifth).
+- **Sea:** the fog shows earlier and thickens evenly; no grey band below the sea; own fog-turn-back lines at mild and full; the glint marks at most three patches.
+- **Sea:** the fog ring now turns a rower round instead of firing again on the same cell; a boat left on the open sea is brought to a shore at dawn so it can be boarded again.
+- **Woods:** brambles are gone at the Off content setting and can be cut with the axe at the others; the fallen oak in Harrow Wood can be cut through; nobody is shut in at the lake, the hollow or the lane (the lake now leads on by its south and east edges); a quarter fewer trees in the filler woods.
 
 ## 0.27.6
 
 - **Neighbours:** ask any villager "What do you like?" from one heart; each answers in their own voice. The gift page says it counts from this version, and everyday gifts to the same villager pay less within two weeks.
 - **Story clues:** the red umbrella and the scrap of music on the green can be examined, and the villagers who are looking for them can be told.
+- **Mines:** monsters give a short warning before their first blow; deeper floors hit harder and bites in quick succession are costlier; two new monsters (Puffcap, Stone Beetle); the Bone Walker's face is redrawn; the floor 40 boss is more eldritch at higher horror levels; combat help matches how it plays.
 - **Crafting:** the cursor goes to the top of what you can still make after a craft; the forager plate says what it takes; jar, keg and furnace recipes are listed and explained; new help topics for jars, jam, pickles, wheat and flour; grinding takes 30 minutes; Pastures help is split into readable parts.
 - **Time:** fishing and reading time scale with the day length; the Options row explains it.
 - **Torches:** the warning is for your last torch; a low-supply count shows when a torch lights.
@@ -114,3 +141,4 @@ Player-facing changes from version 0.27.0 on. Story spoilers are left out of thi
 - **Two new sounds** go with them.
 - **Hazel and Dr. Penn** have something to say about what you find.
 - **A quest,** optional, follows the objects and rewards nothing.
+- **Mild and full horror only:** with horror off, none of it is there.

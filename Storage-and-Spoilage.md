@@ -14,4 +14,12 @@ Food is **fresh**, then **stale** (marked, and worth less), then **spoiled**. Ra
 ## Builder's mallet (hammer)
 The hammer lifts a building, the bed, the kitchen, the shipping bin, a chest, a machine, a fence or a piece of furniture so you can put it down somewhere else. Swing it at the thing, then swing again where it should go. An empty jar, keg, churn, smoker, furnace or prep board goes straight into your backpack; one with a batch inside is carried in your hands. Empty a chest before picking it up. See [Tools](Tools).
 
+
+## The "Food spoils" option
+Options > Gameplay has **Food spoils**, on by default. Turned **off**:
+- nothing new spoils, and there are no spoilage warnings (no mark on the item bar or backpack, no evening prompt, no bed warning);
+- each dawn your food (backpack and chests) is dated afresh, so switching it **back on** restarts the clock from that day;
+- food that has **already spoiled** stays spoiled;
+- cold storage (root cellar, icebox, refrigerator, freezer) does nothing while it is off.
+
 Back to [Chore Aids](Chore-Aids).

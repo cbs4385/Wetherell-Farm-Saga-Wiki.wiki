@@ -8,7 +8,7 @@ Welcome to the player wiki for **Wetherell Farm Saga**, a cozy farming and life 
 - [Villagers](Villagers), the [Gift Guide](Gift-Guide) and the [Calendar](Calendar)
 - [Recipes and Crafting](Recipes-and-Crafting)
 - [Chore Aids](Chore-Aids): sprinklers, scarecrows, fertilizer, auto-feeders, storage
-- [Horror Setting](Horror-Setting): the intensity dial (spoiler-free)
+- [Horror Setting](Horror-Setting): the intensity choice, dread, presence events and wards
 
 ## Browse by topic
 | World | Items | Systems |
@@ -20,4 +20,4 @@ Welcome to the player wiki for **Wetherell Farm Saga**, a cozy farming and life 
 | [Clock Tower](Clock-Tower) | [Food](Food), [Artisan Goods](Artisan-Goods) | [Animals](Animals) |
 | | [Resources](Resources), [Machines](Machines), [Furniture](Furniture) | [Fertilizer](Fertilizer), [Cookbooks](Cookbooks) |
 
-Pages for items, crops, recipes and villagers are generated from the game's data and track the current version. This wiki is spoiler-conscious: story secrets are not covered.
+Pages for items, crops, recipes and villagers are generated from the game's data and track the current version. This wiki is written for playtesters and does not hide spoilers.
