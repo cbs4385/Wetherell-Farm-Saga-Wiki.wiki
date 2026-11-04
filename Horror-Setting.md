@@ -49,5 +49,8 @@ A seam is a place you trust that slips for a moment: a conversation, the clock, 
 | **The journal writes ahead.** An entry in your own hand about a day you have not lived yet; gone the next time you open it. Late. | dread 50 | Yes | No |
 | **The festival loop.** At a festival, once a year from Year 2, the music repeats a bar and every villager repeats a gesture, then static. | dread 50 | Yes | No |
 
+## Clue notes and the journal
+Clue notes you have found can be read again. A **Small clues** page in the journal lists them. Some inspected Mythos icons change with your dread.
+
 ## Wards
 At full intensity hunters walk the forest maps at night once the wood has stirred. A **ward** (made after Dorian teaches the recipe) turns them aside. A ward now lasts **one night or one outing**: it ends at dawn, **or as soon as you leave the map you used it on**, whichever comes first, and it is spent when you use it. Using a second one while the first still works is refused ("The ward you used is still working."). A ward made in a game saved before this change works anywhere until dawn. Dorian's gift and the ritual-night rule are unchanged.

@@ -2,6 +2,14 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.5
+
+- **Look closer:** K, or LT+Y on a gamepad, opens a window on the item you hold or point at: on the hotbar, in the backpack, in chests and on placed machines. A button in the backpack opens it too.
+- **Look closer:** shows the recipes an item goes into, Help Wanted requests, Clock Tower bundles and shops; unlearned recipes show as ?.
+- **Look closer:** shops show the buy price only.
+- **Clues:** clue notes you have found can be read again; a Small clues page in the journal lists them.
+- **Horror:** some inspected Mythos icons change at high dread.
+
 ## 0.29.4
 
 - **Chests:** Sort combines food of the same kind and quality into one stack, with the average freshness.
