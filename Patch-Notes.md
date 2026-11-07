@@ -2,6 +2,13 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.7
+
+- **Furniture:** a turned piece shows its own side and back views instead of lying on its side: couch, bed, counter, chairs, armchair, dining table and range.
+- **Dialogue:** the dialogue box keeps one size, with the answers in a column of buttons at the right.
+- **Weather:** driftwood no longer sways in the wind.
+- **Horror:** the quest The Things That Remember says what to look for and where to look.
+
 ## 0.29.6
 
 - **Pastures:** from dusk, use the feed or fibre in your hand near the pasture to call the animals in; they follow you and go into their house at its door.

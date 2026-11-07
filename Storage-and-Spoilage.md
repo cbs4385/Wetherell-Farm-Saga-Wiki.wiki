@@ -15,7 +15,7 @@ Food is **fresh**, then **stale** (marked, and worth less), then **spoiled**. Ra
 **Sort** puts the contents in order and merges food of the same kind and quality into one stack, at the count-weighted average freshness. Food that has gone off and food of a different quality stay in their own stacks.
 
 ## Builder's mallet (hammer)
-The hammer lifts a building, the bed, the kitchen, the shipping bin, a chest, a machine, a fence or a piece of furniture so you can put it down somewhere else. Swing it at the thing, then swing again where it should go. An empty jar, keg, churn, smoker, furnace or prep board goes straight into your backpack; one with a batch inside is carried in your hands. Empty a chest before picking it up. See [Tools](Tools).
+The hammer lifts a building, the bed, the kitchen, the shipping bin, a chest, a machine, a fence or a piece of furniture so you can put it down somewhere else. A turned piece of furniture shows its own side and back views (couch, bed, counter, chairs, armchair, dining table and range). Swing it at the thing, then swing again where it should go. An empty jar, keg, churn, smoker, furnace or prep board goes straight into your backpack; one with a batch inside is carried in your hands. Empty a chest before picking it up. See [Tools](Tools).
 
 
 ## The "Food spoils" option
