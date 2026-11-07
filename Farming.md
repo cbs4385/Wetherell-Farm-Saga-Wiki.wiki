@@ -15,7 +15,7 @@ Fertilizer, [sprinklers](Sprinklers) (three tiers; see [Chore Aids](Chore-Aids))
 ## Animals
 Build a coop (chickens, ducks, rabbits) or a barn (cows, goats, sheep) with the carpenter, then feed and pet your animals daily for products. Feed chests, a trough and an auto-feeder upgrade reduce the chores. See [Animals](Animals).
 
-**Pastures.** Fence a field beside a coop or barn. Animals go out in the morning, graze (one grass cell a day for a chicken, duck or rabbit, two for goats and sheep, four for a cow), and return at dusk. Grazed ground turns to bare dirt and the grass returns after about three days or when reseeded. No grazing in winter.
+**Pastures.** Fence a field beside a coop or barn. Animals go out in the morning, graze (one grass cell a day for a chicken, duck or rabbit, two for goats and sheep, four for a cow), and return at dusk. Grazed ground turns to bare dirt and the grass returns after about three days or when reseeded. No grazing in winter. **Calling them in:** from dusk to the morning feed, hold feed or fibre and press the use button near the pasture. Animals within earshot follow you for about 40 seconds and go into their house when you stand at its door (the door must be open). By day they are meant to be out, so the call does nothing then.
 
 ## Clearing land
 Trees, weeds, stones and stumps clear with your tools and slowly regrow.

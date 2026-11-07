@@ -2,6 +2,32 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.6
+
+- **Pastures:** from dusk, use the feed or fibre in your hand near the pasture to call the animals in; they follow you and go into their house at its door.
+- **Mine:** timber support frames stand across narrow corridors on floors 1 to 10.
+- **Mine:** the rock walls have edge and corner pieces where they meet open floor.
+- **Mine:** rubble and puddles lie about floors 11 to 39.
+- **Villagers:** their avatars now match their portraits: hair, caps, buns, aprons and vests; Juno wears her goggles.
+- **Villagers:** every villager has at least 30 everyday remarks.
+- **Villagers:** lines rewritten across the cast, to sound more like each of them.
+- **Advice:** Wren, Bram, Tilda, Juno and Elara answer your advice and then decide for themselves.
+- **Shops:** ice is sold in fall and winter.
+- **Lake:** the west edge of Harrow Lake leads on to the river path.
+- **Festival:** the Blossom Day line no longer counts the springs after Year 4.
+- **Barks:** a villager's speech bubble stays inside the top of the screen.
+- **Chests:** Sort also merges food that has no date yet.
+- **Menus:** the journal tabs wrap to two rows at large text; the pause list, inventory, map, skills, help, crafting, kitchen, shop, upgrade and farmer-creator screens fit small screens and large text.
+- **Pad:** Throw away, Put on the ground and Inspect are reachable on a gamepad in the backpack; the map's places and the journal pages can be walked with the pad.
+- **Chat:** the choice list starts at its top, also after a villager's late remark.
+- **Fonts:** the chosen tab keeps its label with the dyslexia font and shows its yellow bar in high contrast; shop rows grow to their text; a notice waits while a window is open.
+- **Horror:** at Mild and Full, Ione's, Felix's and Elara's late-night heart-event lines now appear only with the horror on; Off keeps the cozy versions.
+- **Horror:** a gap in the second year's unease is filled with six new moments from Wren, Hazel, Bram, Dorian, Juno and Tilda.
+- **Horror:** after Hazel's errand, Tilda and Marcus have something to say, a few days on.
+- **Horror:** the Joined ending has its own gentler picture at Mild.
+- **Horror:** Felix's lantern-lid line returns at Full; Mild gets a softer one.
+- **Horror:** the lines of the strange objects, the Keepers' remarks and the watching villagers were rewritten.
+
 ## 0.29.5
 
 - **Look closer:** K, or LT+Y on a gamepad, opens a window on the item you hold or point at: on the hotbar, in the backpack, in chests and on placed machines. A button in the backpack opens it too.
