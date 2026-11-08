@@ -13,8 +13,18 @@
 - [Skills](Skills)
 - [Fishing](Fishing)
 - [Mining](Mining)
+- [Combat and Health](Combat-and-Health)
 - [Clock Tower](Clock-Tower)
+- [Festivals](Festivals)
+- [Farmhouse and Decorating](Farmhouse-and-Decorating)
 - [Horror Setting](Horror-Setting)
+
+**Playing the game**
+- [Interface and HUD](Interface-and-HUD)
+- [Energy, Tiredness and Sleep](Energy-Tiredness-and-Sleep)
+- [Controls](Controls)
+- [Options](Options)
+- [Menus and Journal](Menus-and-Journal)
 
 **Database**
 - [Crops](Crops)

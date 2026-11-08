@@ -1,0 +1,27 @@
+# Farmhouse and Decorating
+
+Your farmhouse is home: the bed, the kitchen range for cooking, the dining table (Edmund left parsnip seeds on it), the mailbox, a tool rack in front of the house just east of the door, and the shipping bin by the house. You can furnish the house and the farm with furniture from the carpenter (see [Furniture](Furniture) for the full list with prices; flooring and wall finishes are there too).
+
+## The builder's mallet and build mode
+Press **B** (or hold LT and RT on a pad for 3 seconds) to enter **build mode**: time stands still and the mallet is in your hand. It works on your farm and inside your own buildings.
+- Use the mallet on a piece of furniture to **lift** it into a free slot of the item bar. Pick that slot and use it on an empty square to **set it down**. **R** turns it before you set it down (each turn is shown in degrees, and a turned piece shows its own side and back views).
+- Beds, chests, machines, the shipping bin, buildings, fences and the kitchen are carried **one at a time**. A machine with a batch inside is carried whole. The interact key puts a carried thing back where it was.
+- Leave build mode with B, or hold both triggers for three seconds.
+
+### Why it will not go down
+| Message | Meaning |
+|---|---|
+| Too close to the edge of the farm | It will not fit there. |
+| Something is in the way | A tree, rock, plant, dug soil or another object. |
+| Too close to the farmhouse / to another building | Leave a space between buildings. |
+| You are standing there | Step away first, or you would be walled in. |
+| The door needs clear ground in front of it | Keep the doorway clear so you can walk in. |
+| Your backpack is full | Make room and swing again. |
+| This piece only goes back into the farmhouse | Some fixtures belong indoors. |
+| Furniture goes in your house or on your farm | You cannot place it elsewhere. |
+
+## Fences, gates and pastures
+Fence and gates are set down with the use button; hold it to run a line. Fence a field against a coop or barn to make a pasture, and lift planks with the mallet. See [Farming](Farming).
+
+## Moving and storing things
+See [Storage and Spoilage](Storage-and-Spoilage) for chests, the tool rack, the root cellar, icebox, refrigerator and freezer.

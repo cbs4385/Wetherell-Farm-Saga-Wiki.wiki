@@ -9,6 +9,9 @@ Welcome to the player wiki for **Wetherell Farm Saga**, a cozy farming and life 
 - [Recipes and Crafting](Recipes-and-Crafting)
 - [Chore Aids](Chore-Aids): sprinklers, scarecrows, fertilizer, auto-feeders, storage
 - [Horror Setting](Horror-Setting): the intensity choice, dread, presence events and wards
+- [Interface and HUD](Interface-and-HUD), [Controls](Controls) and [Options](Options)
+- [Energy, Tiredness and Sleep](Energy-Tiredness-and-Sleep), [Combat and Health](Combat-and-Health)
+- [Festivals](Festivals), [Menus and Journal](Menus-and-Journal), [Farmhouse and Decorating](Farmhouse-and-Decorating)
 
 ## Browse by topic
 | World | Items | Systems |
