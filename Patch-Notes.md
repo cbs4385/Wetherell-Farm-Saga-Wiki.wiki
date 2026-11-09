@@ -2,6 +2,15 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.8
+
+- **Farmhouse:** the kitchen has a clear lane, so you no longer walk through the bedroom to pass the jars; the range and the counter moved.
+- **Farmhouse:** your starter seed packet sits on the dining table with a bolder, darker border, and the seeds tip tells you to take the seeds from the dining table.
+- **Farmhouse:** the kitchen and the bedroom are 175 percent as tall; an existing save's house grows to match.
+- **Furniture:** things placed on furniture, and items dropped on the ground, are drawn on top of it.
+- **Saving:** a toast and a small save icon show when the game autosaves.
+- **Saving:** leaving the game with changes not yet saved asks whether to save first.
+
 ## 0.29.7
 
 - **Furniture:** a turned piece shows its own side and back views instead of lying on its side: couch, bed, counter, chairs, armchair, dining table and range.

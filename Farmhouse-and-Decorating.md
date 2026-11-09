@@ -1,6 +1,6 @@
 # Farmhouse and Decorating
 
-Your farmhouse is home: the bed, the kitchen range for cooking, the dining table (Edmund left parsnip seeds on it), the mailbox, a tool rack in front of the house just east of the door, and the shipping bin by the house. You can furnish the house and the farm with furniture from the carpenter (see [Furniture](Furniture) for the full list with prices; flooring and wall finishes are there too).
+Your farmhouse is home: the bed, the kitchen range for cooking (the kitchen has a clear lane, so you can pass the jars without going through the bedroom; the kitchen and the bedroom are 175 percent as tall, and an existing save's house grows to match), the dining table (Edmund left parsnip seeds on it), the mailbox, a tool rack in front of the house just east of the door, and the shipping bin by the house. You can furnish the house and the farm with furniture from the carpenter (see [Furniture](Furniture) for the full list with prices; flooring and wall finishes are there too).
 
 ## The builder's mallet and build mode
 Press **B** (or hold LT and RT on a pad for 3 seconds) to enter **build mode**: time stands still and the mallet is in your hand. It works on your farm and inside your own buildings.
