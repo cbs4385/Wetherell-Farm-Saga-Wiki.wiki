@@ -28,4 +28,4 @@ Keyboard and mouse and gamepad (Steam Deck friendly) work for every screen, with
 On a **new game**, after you pick a save slot, a screen asks how much horror you want (Off, Mild or Full, nothing preselected); you can change it later in Options.
 
 ## Pets
-You may adopt a dog or a cat. Pets bond with you; a cat left alone may break a small thing at home (an Option turns this off).
+You may adopt a dog or a cat. Pets bond with you. A dog potters about the farm instead of following at your heels; call it (H, or hold LT and press B on a pad) and it comes and stays with you for ten game minutes, through doors and into the night. A dog is adopted at bond 12 and loses 1 a day without a pet; it is warned at 8 and leaves at 6, and comes back later as a stray with its bond kept. Pet it every day or two. a cat left alone may break a small thing at home (an Option turns this off).

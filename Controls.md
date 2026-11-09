@@ -1,6 +1,6 @@
 # Controls
 
-Keyboard and mouse and gamepad both work for every screen. Every binding below can be changed in **Options > Keyboard and mouse** and **Options > Controller** (each action has a primary and a secondary key; "Reset key bindings" restores these). If you rebind a key already in use, the two swap so no key does two things. A pad button is named in its Xbox position (A south, B east, X west, Y north; LB/RB/LT/RT are the shoulders and triggers).
+Keyboard and mouse and gamepad both work for every screen. Every binding below can be changed in **Options > Keyboard and mouse** and **Options > Controller** (each action has a primary and a secondary key; "Reset key bindings" restores these). Every action can be rebound, for the keyboard and for the controller, including Drop (G), Discard (Delete), Call the dog (H), crafting, the previous-row button and the 12 item slots. An action with no default controller button shows as none until you bind one. If you rebind a key already in use, the two swap so no key does two things. A pad button is named in its Xbox position (A south, B east, X west, Y north; LB/RB/LT/RT are the shoulders and triggers).
 
 ## In the world
 | Action | Keyboard and mouse | Gamepad |
@@ -24,7 +24,9 @@ Keyboard and mouse and gamepad both work for every screen. Every binding below c
 | Crafting | C | (from the Crafting tab of the menu) |
 | Pause menu | Esc | Start |
 | Build mode | B | Hold LT and RT together for 3 seconds |
-| Throw away the selected item | Delete | (Throw away button in the backpack) |
+| Throw away the selected item (Discard) | Delete | (Throw away button in the backpack) |
+| Drop the selected item on the ground | G | (Put on the ground button in the backpack) |
+| Call the dog | H | Hold LT, press B |
 
 **Holding an action button repeats it** after the animation: tilling, watering, chopping, mining, harvesting and the rest. (The rod and the hammer do not repeat.)
 
@@ -39,7 +41,7 @@ Keyboard and mouse and gamepad both work for every screen. Every binding below c
 | Sell or move just one of a stack | Right-click | |
 | Move half of a stack (chests) | Shift-click | |
 
-In the Crafting and Help screens, Up from the top row moves to the menu tabs. At large text or on a small window the menu tabs wrap to two rows and the pad walks across both. In the backpack a gamepad reaches Throw away, Put on the ground and Inspect with left and right.
+The right stick scrolls the detail pane beside a menu list. In the Crafting screen, walking the tabs with the pad shows each tab. In the Crafting and Help screens, Up from the top row moves to the menu tabs. At large text or on a small window the menu tabs wrap to two rows and the pad walks across both. In the backpack a gamepad reaches Throw away, Put on the ground and Inspect with left and right.
 
 ## Build mode
 **B** (or both triggers held for three seconds) enters and leaves build mode: see [Farmhouse and Decorating](Farmhouse-and-Decorating).

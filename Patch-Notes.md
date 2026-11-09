@@ -2,6 +2,17 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.9
+
+- **Dog:** it potters about the farm instead of following at your heels; call it (H, or hold LT and press B) and it comes and stays with you for ten minutes, through doors and into the night.
+- **Dog:** a dog that goes days without a pet leaves.
+- **Controls:** every action can be rebound for the keyboard and for the controller, including drop, throw away, call the dog, crafting and the item slots.
+- **Menus:** the right stick scrolls the detail pane beside the list; walking the crafting tabs with the pad shows each tab.
+- **Shops:** ice is sold all year.
+- **Planting:** trees and grass seed can no longer be planted along the edge of a map, beside a door or on a dropped item, where they used to be lost.
+- **Chests:** new eggs and other fresh food join the stack already in a chest or the backpack without sorting.
+- **Resources:** nothing to pick or cut stands where reaching it walks you through a door.
+
 ## 0.29.8
 
 - **Farmhouse:** the kitchen has a clear lane, so you no longer walk through the bedroom to pass the jars; the range and the counter moved.

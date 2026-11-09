@@ -1,38 +1,63 @@
-# Menus and Journal
+# Options
 
-Press **M** (Select on a pad) for the game menu. It has eleven tabs; switch with Q / E (LB / RB) or by clicking.
+Open Options from the pause menu (Esc / Start) or the main menu. Settings are saved on your computer and apply to every save. Pages: Sound, Display, Accessibility, Dialogue and text, Gameplay, Content and language, Keyboard and mouse, Controller. Use the tab keys (Q / E, LB / RB) to change page.
 
-| Tab | What it holds |
+## Sound
+| Option | Default |
 |---|---|
-| **Skills** | Farming, Foraging, Mining, Fishing and Combat levels and perks ([Skills](Skills)). |
-| **Neighbors** | Everyone you have met, how well you get on (hearts out of 10), their birthday, whether you have talked today, where they are, and what they like to be given. Point at a heart row for the progress toward the next heart. |
-| **Calendar** | The days of the season with birthdays and festivals marked, and the moon ([Calendar](Calendar), [Festivals](Festivals)). |
-| **Map** | Wetherell and the places around it. |
-| **Journal** | Quests, Letters and Help wanted (below). |
-| **Crafting** | What you can make from what you carry and the recipes you know. Some need a workbench or the kitchen ([Recipes and Crafting](Recipes-and-Crafting)). |
-| **Collections** | A tally of what you have shipped and earned (items shipped for gold, the most shipped item), and what you have found, grown and made: crops, forage, fish, goods and dishes, resources; your **biggest catches** per fish (in cm) and the next fish-log reward. |
-| **Memories** | Scenes you have seen play out. You can watch them again here; replays change nothing in your game. |
-| **Gossip** | Rare lines overheard from villagers are kept in this book. |
-| **Gazette** | The village newspaper: the weather, news from the farms and classified notices. |
-| **Help** | Every tool and everyday topic (eating, chests, quality, trees, wild plants, quests, sleeping, shops, the village cat, pastures, cooking, mining, fishing, monsters, jars, flour and more), with a search box. The menu tour is here too ("Menu tour" in the pause menu). |
+| Master | 100% |
+| Music | 70% |
+| Effects | 80% |
+| Ambience | 70% |
 
-## The Journal
-- **Quests:** your active quests and what each still needs; completed ones are counted; quests that ran out of time are listed as Lapsed. The **Tracking** button switches a quest on or off the on-screen list.
-- **Letters:** letters from neighbours and the town (the mailbox letters teach the early game).
-- **Help wanted:** the jobs posted on the village board.
-- Extra pages appear as you learn things: the wild places (the stones in the deep woods open on the nights of the full moon, the 15th to the 18th, from dusk until morning), and, with horror on, a page about the wood and the Keepers' rite, and a **Small clues** page ([Horror Setting](Horror-Setting)).
-- At large text the journal tabs wrap to two rows.
+## Display
+| Option | Default / range |
+|---|---|
+| Resolution | 1280 x 720 (at least 640 x 360) |
+| Fullscreen | On |
+| VSync | On |
+| UI size | 1.0 (0.75 to 1.5) |
+| Status bar see-through | 0.2 (0 solid to 0.6) |
+| Language | English |
 
-## The Help Wanted board
-The village board posts jobs: **Bring N x item** for a gold reward ("(any kind)" accepts any member of a group), each with a number of days left (a job on its last day says "last day"). **Accept** a job, then **Deliver** the items. A request for a group (jam, eggs, milk, wool, pickles, cheese) takes any member: see [Clock Tower](Clock-Tower).
+## Accessibility
+| Option | What it does |
+|---|---|
+| Font | Choose an installed font, or the game's own. A dyslexia-friendly font is offered. |
+| Title color / Text color | Set the colour of headings and of ordinary text (red, green, blue sliders; "Return to default"). |
+| Color-blind colors | Bars and warnings use colours that stay apart for red-green colour blindness. |
+| High contrast | Black panels, white text and bright accents on every screen. |
+| Reduce flashes and flicker | No lightning flashes. |
+| Intense lightning (full horror) | Brighter, more frequent, double flashes in storms. Full horror only; Reduce flashes switches it off. Off by default. |
 
-## Talking to a villager
-Press interact facing someone. After a chat you can **Keep chatting**, **Do something together** (tell a joke, give a compliment, ask for advice, tease them gently), **Sell something**, **Talk about a book you read**, **What do you like?** (they tell you what they love, like and would rather not be given), or hand over what a request asked for. Gifts: see [Gift Guide](Gift-Guide). The chat options can be turned off in [Options](Options).
+## Dialogue and text
+| Option | Default |
+|---|---|
+| Text speed (Slow, Normal, Fast, Instant) | Normal |
+| Auto-advance dialogue (moves on by itself after a read time) | Off |
+| Chat options after talking (topics and social actions: jokes, compliments, advice, teasing) | On |
+| Villager voices (blips) | On |
+| Villager chatter bubbles (short ambient lines in speech bubbles) | On |
+| Stream mode | Off. Makes dialogue text 1.2 times larger and sets at least Fast text speed. |
+| Choice timer (chat vote) | 0 (none); steps of 15, 30 and 60 seconds. When set, a choice waits that long before the default is taken. |
 
-## Shops, the shipping bin and quantities
-- **Shops:** face the counter and interact to buy and to sell; shops keep hours ([Shops](Shops)). Buying and selling ask how many ("Costs 120 g", "Worth 40 g"); the all button (>>) takes the whole stack.
-- **The shipping bin** by your house: put crops and goods in the lot and ship it; you are paid overnight. The morning summary lists the day's earnings.
-- **Throwing away:** in the backpack choose Throw away, or press Delete while the bar holds the item; it asks first. The last tool of each kind and anything the story still needs cannot be thrown away.
-- **The backpack** starts at twelve slots; a stack takes one slot however many it holds, but different kinds and different qualities take their own. With no room, what you pick up or catch is lost or left behind: use a chest ([Storage and Spoilage](Storage-and-Spoilage)).
+## Gameplay
+| Option | Default |
+|---|---|
+| Food spoils | On. Off: nothing ages or spoils, and cold storage does nothing. See [Storage and Spoilage](Storage-and-Spoilage). |
+| Relaxed energy (half cost) | Off. Tool and combat costs are halved ([Energy, Tiredness and Sleep](Energy-Tiredness-and-Sleep)). |
+| Day length | Normal (about 17 minutes). Long about 24, Short about 12, Very long about 45. Can be changed at any time. |
+| Aim the tool square with the mouse | On |
+| List quests on screen | On |
+| Tool tips and tutorial messages | On |
+| Name things under the mouse | On |
+| The cat may break small things when left alone | On |
 
-See [Interface and HUD](Interface-and-HUD).
+## Content and language
+**Horror intensity:** Off, Mild or Full (default Full). On a new game you choose it on its own screen first. See [Horror Setting](Horror-Setting). There is also a **Content notes** section.
+
+## Keyboard and mouse, Controller
+Every action is listed, new ones included (Drop, Discard, Call the dog), and a controller action with no default button shows as none until bound. The tables of actions with a Primary and a Secondary key (Actions, Walking, Item slots, Menus); click a key, then press the new one (Esc or a wait cancels). The controller page does the same for buttons, including the chords for build mode, peek row and look closer, and has a switch for what walks the farmer (left stick or D-pad, default stick) and what moves through menus (D-pad or left stick, default D-pad). Defaults are in [Controls](Controls).
+
+## Saves
+The game autosaves each night, and a toast ("Autosaved.") and a small save icon show whenever the game saves. If you quit the game or go back to the title screen with changes not yet saved, it asks: Save and quit, Quit without saving, or Cancel (Cancel is the default). **Save Game** in the pause menu saves at once. A new game asks you to choose a save slot first; an occupied slot asks before it overwrites, and deleting a save asks too ("It cannot be brought back"). When started from Steam you may choose to save to Steam Cloud or to this computer only.
