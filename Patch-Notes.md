@@ -2,6 +2,12 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.10
+
+- **Tidewatch:** joining at Felix's board now counts: your catches score and the board pays out at five.
+- **Menus:** long text scrolls instead of running under the buttons: the end-of-day list, item tooltips, letters, message and question boxes, upgrades, the job board, the inspect window and the menu tour.
+- **Pad:** the cursor no longer starts on a scroll bar.
+
 ## 0.29.9
 
 - **Dog:** it potters about the farm instead of following at your heels; call it (H, or hold LT and press B) and it comes and stays with you for ten minutes, through doors and into the night.
