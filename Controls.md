@@ -41,7 +41,7 @@ Keyboard and mouse and gamepad both work for every screen. Every binding below c
 | Sell or move just one of a stack | Right-click | |
 | Move half of a stack (chests) | Shift-click | |
 
-The right stick scrolls the detail pane beside a menu list. In the Crafting screen, walking the tabs with the pad shows each tab. In the Crafting and Help screens, Up from the top row moves to the menu tabs. At large text or on a small window the menu tabs wrap to two rows and the pad walks across both. In the backpack a gamepad reaches Throw away, Put on the ground and Inspect with left and right.
+The right stick scrolls the detail pane beside a menu list. In the Crafting screen, walking the tabs with the pad shows each tab. In the kitchen and the shops, pressing Down on a tab goes straight into the list. The kitchen window changes recipe category with LB and RB and shows a hint line at the foot. The pad can reach the Close button on every crafting list and in the shipping bin. In the Crafting and Help screens, Up from the top row moves to the menu tabs. At large text or on a small window the menu tabs wrap to two rows and the pad walks across both. In the backpack a gamepad reaches Throw away, Put on the ground and Inspect with left and right.
 
 ## Build mode
 **B** (or both triggers held for three seconds) enters and leaves build mode: see [Farmhouse and Decorating](Farmhouse-and-Decorating).

@@ -1,9 +1,10 @@
 # Machines
 
-17 items. Prices are in gold; "Sold in" lists the shops that stock the item.
+18 items. Prices are in gold; "Sold in" lists the shops that stock the item.
 
 |  | Item | Description | Sells for | Buy price | Energy | Sold in |
 |---|---|---|---|---|---|---|
+| <img src="images/item-machine-animal-box.png" width="32" alt=""> | Animal Crate | Tilda brought your animals over in this. Open it to let them out. | - | - | - | - |
 | <img src="images/item-machine-churn.png" width="32" alt=""> | Butter Churn | Turns milk into cream and cream into butter, if you keep at the handle. Set it down and use it. | 112 | 450 | - | carpenter |
 | <img src="images/item-machine-chest.png" width="32" alt=""> | Chest | Stores your things. Place it with the use key, open it with the interact key. Use the builder's mallet to pick it up when empty. | - | - | - | - |
 | <img src="images/item-machine-crayfish-cage.png" width="32" alt=""> | Crayfish Cage | Set it on the shore of a pond, the lake or the river and it catches crayfish by itself: one after a day, one more for each day it is left, up to five. Use it to empty it. | 45 | 180 | - | fish |

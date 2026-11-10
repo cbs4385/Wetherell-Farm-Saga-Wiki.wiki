@@ -2,6 +2,15 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.11
+
+- **Animals:** Tilda brings the animals you buy to the farm at half past five, in a crate; open it to let them out.
+- **Shop:** a warning when your coops and barns have no room for the animals you are buying; the sale still goes through.
+- **Foraging:** the watercress growing back has a picture of its own and is no longer mistaken for a weed.
+- **Pad:** down from a tab in the kitchen, the shops and the crafting list goes straight into the list.
+- **Pad:** the kitchen window changes category with LB and RB and says so at the foot.
+- **Pad:** the Close button can be reached on every crafting list, in the shipping bin and in the options; Back and the categories can be reached from every options page.
+
 ## 0.29.10
 
 - **Tidewatch:** joining at Felix's board now counts: your catches score and the board pays out at five.

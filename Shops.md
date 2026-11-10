@@ -1,6 +1,6 @@
 # Shops
 
-Shops with many items group their stock into tabs (for example Seeds, Saplings, Animals, Cookbooks, Pantry, Supplies and Furniture at the general store). Shops keep hours and a weekly day off, staggered so something is always open. A closed door is locked and its note gives the hours.
+Shops with many items group their stock into tabs (for example Seeds, Saplings, Animals, Cookbooks, Pantry, Supplies and Furniture at the general store). Shops keep hours and a weekly day off, staggered so something is always open. Animals bought at the general store are brought to your farm by Tilda at 17:30 in a crate ([Farming](Farming)). A closed door is locked and its note gives the hours.
 
 | Shop | Hours | Day off |
 |---|---|---|
