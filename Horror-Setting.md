@@ -1,6 +1,6 @@
 # Horror Setting
 
-Beneath the cozy surface, Wetherell has a slow-burn cosmic-horror layer. You decide how much of it you want.
+Beneath the cozy surface, Wetherell has a slow-burn cosmic-horror layer. Since 0.29.12 the Tenants are drawn as one animated hooded figure everywhere they appear (the hill figures, the hunter and its body, the night figure on the farm, and the visitor who brings a Winding Key piece): walking, carrying, running, striking, hurt and gesturing, with the face and the cloth changing by the game's tone. You decide how much of it you want.
 
 **Choosing the level.** On a **new game**, after you click a save slot on the new-game screen (the optional look-of-your-farmer screen comes before that), a screen asks "How much horror?" with three choices, **Off**, **Mild** and **Full**, and nothing selected: Start the game stays off until you pick one. Back returns to the new-game screen and leaves the setting as it was. You can change the level later in Options.
 

@@ -4,7 +4,7 @@
 A tile goes untilled, then tilled, then watered, and watering resets each night. A crop advances one stage per watered day; rain waters everything.
 
 ## Crops
-There are 24 field crops for spring, summer and fall (five grow in two seasons), plus four fruit trees, one per season (cherry, peach, apple, persimmon). Winter has no field crops; the greenhouse grows any crop in any season. Some crops regrow for several harvests. See [Crops](Crops).
+There are 26 field crops for spring, summer and fall (five grow in two seasons), plus four fruit trees, one per season (cherry, peach, apple, persimmon). Winter has no field crops; the greenhouse grows any crop in any season. Some crops regrow for several harvests. See [Crops](Crops).
 
 ## Quality
 Harvests come in Normal, Silver, Gold and Iridium quality, driven by your Farming level and [fertilizer](Fertilizer).

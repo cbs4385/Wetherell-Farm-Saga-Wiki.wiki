@@ -1,6 +1,6 @@
 # Gift Guide
 
-Who loves what. Gifts: twice a week per villager, eight times the points on a birthday. Repeated everyday gifts to the same person lose value over two weeks.
+Who loves what. Gifts: twice a week per villager, eight times the points on a birthday. Repeated everyday gifts to the same person lose value over two weeks. A gift a villager does not care for (neutral or disliked) is followed by one line in their own voice that names something they love or like, going round their lists in order, so a few poor gifts teach you their tastes. A loved or liked gift gets no hint. **What do you like?** in the chat menu still tells you outright.
 
 |  | Item | Loved by |
 |---|---|---|

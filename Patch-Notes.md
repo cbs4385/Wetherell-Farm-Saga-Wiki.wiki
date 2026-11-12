@@ -2,6 +2,15 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.12
+
+- **Clock tower:** the Winding Key has a second way to each of its six pieces: dream of one, do the small deed the dream asks, and the piece turns up on the kitchen table; the quest log counts the pieces (N of 6) and says what each one needs.
+- **Gifts:** a gift a villager does not care for is answered in their own voice with a hint of something they like.
+- **Neighbours:** the footer names the control that scrolls a villager's details; after pressing A on a villager the pad cursor stays on the list instead of dropping to the tabs.
+- **Pad:** LB with the left stick scrolls the detail pane on controllers that have no right stick.
+- **Pad:** crafting and walking fixes.
+- **Tenants:** an animated hooded figure everywhere they appear: walking, carrying, running, striking, hurt and gesturing.
+
 ## 0.29.11
 
 - **Animals:** Tilda brings the animals you buy to the farm at half past five, in a crate; open it to let them out.

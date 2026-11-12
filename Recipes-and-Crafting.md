@@ -2,7 +2,7 @@
 
 Ingredients come from your pack and nearby chests. Many recipes unlock with a skill level or a cookbook. Cooking happens in the farmhouse kitchen; machines work in world time and show a ready badge.
 
-- **Learning:** you start knowing about three quarters of the dishes; the rest come from the five cookbooks you can find and buy ([Cookbooks](Cookbooks)) and from story moments. The cookbook has tabs by category.
+- **Learning:** you start knowing about three quarters of the dishes; the rest come from the eleven cookbooks (eight are sold at the general store, three turn up elsewhere; [Cookbooks](Cookbooks)) and from story moments. The cookbook has tabs by category.
 - **Stations:** stove, oven, prep board, butter churn and smoker each have their own recipes. Every dish takes time; ovens, stocks and smoking work unattended and are collected later.
 - **"Any" ingredients:** "any fish" takes every fish, "any sea fish" and "any pond fish" their own waters, and the same for the other "any" ingredients. Quality never stops an ingredient being used.
 - **Running out:** when the supplies for a recipe run out, crafting stops and says so.

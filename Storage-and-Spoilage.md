@@ -6,9 +6,9 @@ Food is **fresh**, then **stale** (marked, and worth less), then **spoiled**. Ra
 |---|---|---|---|---|
 | <img src="images/item-machine-chest.png" width="24" alt=""> | Chest | 36 slots | Plain storage; nearby chests also supply crafting ingredients | 25 Wood |
 | <img src="images/item-machine-root-cellar.png" width="24" alt=""> | Root Cellar | 48 slots | Crops and forage last twice as long | 400g at the carpenter, or 40 Wood, 30 Stone, 10 Fiber |
-| <img src="images/item-machine-icebox.png" width="24" alt=""> | Icebox | 12 slots | With a block of ice inside, food keeps 3x as long; a block lasts a week | 600g at the carpenter, or 30 Wood, 2 Copper Bar |
+| <img src="images/item-machine-icebox.png" width="24" alt=""> | Icebox | 12 slots | With a block of ice inside, food keeps 3x as long; a block lasts a week; the general store sells blocks of ice all year | 600g at the carpenter, or 30 Wood, 2 Copper Bar |
 | <img src="images/item-machine-refrigerator.png" width="24" alt=""> | Refrigerator | 24 slots | Stays cold on its own; food lasts 6x as long | 3,000g (carpenter, traveling merchant), or 5 Iron Bar, 5 Copper Bar, 1 Gold Bar |
-| <img src="images/item-machine-freezer.png" width="24" alt=""> | Freezer | 24 slots | Nothing in it goes off at all | 8 Iron Bar, 2 Gold Bar |
+| <img src="images/item-machine-freezer.png" width="24" alt=""> | Freezer | 24 slots | Nothing in it goes off at all | 4,000g at the carpenter, or 8 Iron Bar, 2 Gold Bar |
 | <img src="images/item-machine-toolrack.png" width="24" alt=""> | Tool Rack | 12 slots | Hangs your tools; open it to take or put back | - |
 
 ## Sorting a chest
