@@ -1,6 +1,6 @@
 # Fishing
 
-Fishing is a timing mini-game. There are more than 50 species, found in the ocean, ponds and the lake, and which bite depends on location, season, time of day and weather; some only bite at night.
+Fishing is a timing mini-game. The "fish are biting" notice for a bright, busy spot no longer turns up the next morning. There are more than 50 species, found in the ocean, ponds and the lake, and which bite depends on location, season, time of day and weather; some only bite at night.
 
 - Buy rods and bait at the fish stall (see [Shops](Shops); Felix keeps it).
 - Fishing records are tracked, and the summer fishing contest is on Summer 11 ([Calendar](Calendar)).

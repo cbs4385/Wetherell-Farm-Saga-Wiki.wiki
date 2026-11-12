@@ -2,6 +2,19 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.13
+
+- **Pad:** one set of controls in every window: a generic game pad can reach every tab and button, read every text to its end, and step back out one layer at a time; the options list the controls for both kinds of pad.
+- **Pad:** the kitchen and shop categories move up and down as well as along, and A on the category you are on goes into the list; crafting opens on its categories.
+- **Pad:** menus take the D-pad and the left stick together; Options still lets you pick one.
+- **Pad:** the pause menu's Resume can always be reached; a villager's details scroll back up.
+- **Cows:** drawn larger, and their moo is no louder than the other animals.
+- **Map:** no dark outlines round the regions.
+- **Journal:** each clock tower dream is written under its Winding Key piece.
+- **Clock tower:** Tilda's dream says how many goods to ship.
+- **Fishing:** the "fish are biting" notice no longer turns up the next morning.
+- **Crafting:** the ward flower's ingredients are named properly.
+
 ## 0.29.12
 
 - **Clock tower:** the Winding Key has a second way to each of its six pieces: dream of one, do the small deed the dream asks, and the piece turns up on the kitchen table; the quest log counts the pieces (N of 6) and says what each one needs.

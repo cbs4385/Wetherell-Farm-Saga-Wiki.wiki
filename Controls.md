@@ -5,7 +5,7 @@ Keyboard and mouse and gamepad both work for every screen. Every binding below c
 ## In the world
 | Action | Keyboard and mouse | Gamepad |
 |---|---|---|
-| Walk | W A S D or the arrow keys | Left stick or D-pad (an Options switch picks which) |
+| Walk | W A S D or the arrow keys | Left stick or D-pad (an Options switch picks which; the default is the stick) |
 | Run (hold) | Left Shift | LT |
 | Use the item you hold (till, water, swing, cast, eat, place) | Left mouse button or X | X |
 | Interact (talk, open, pick up, sleep, pick a ripe crop) | E or right mouse button | A |
@@ -33,15 +33,32 @@ Keyboard and mouse and gamepad both work for every screen. Every binding below c
 ## In menus and dialogue
 | Action | Keyboard and mouse | Gamepad |
 |---|---|---|
-| Move through a menu | Arrow keys or W A S D, or the mouse | D-pad (or the left stick, by Options switch) |
+| Move through a menu | Arrow keys or W A S D, or the mouse | D-pad and left stick together (the Options "Menu navigation" row picks D-pad and stick, D-pad or Left stick) |
 | Confirm | Enter, Space or click | A |
-| Back / close | Esc | B |
+| Back / close | Esc | B (steps out one layer: from a detail to its list, from a list to the page's tabs, from the tabs to closing the window) |
 | Previous tab | Q or [ | LB |
 | Next tab | E or ] | RB |
 | Sell or move just one of a stack | Right-click | |
 | Move half of a stack (chests) | Shift-click | |
 
-The right stick scrolls the detail pane beside a menu list. In the Crafting screen, walking the tabs with the pad shows each tab. On the Neighbours page the right stick scrolls the selected villager's details (the footer says so); on a controller with no right stick hold LB and push the left stick. After A on a villager the cursor stays on the list. In the kitchen and the shops, pressing Down on a tab goes straight into the list. The kitchen window changes recipe category with LB and RB and shows a hint line at the foot. The pad can reach the Close button on every crafting list and in the shipping bin. In the Crafting and Help screens, Up from the top row moves to the menu tabs. At large text or on a small window the menu tabs wrap to two rows and the pad walks across both. In the backpack a gamepad reaches Throw away, Put on the ground and Inspect with left and right.
+Since 0.29.13 every window follows one set of controls, and a generic game pad can reach every tab and button, read every text to its end and step back out one layer at a time. A menu takes the D-pad and the left stick together by default; a settings file from before that is moved to the combined setting once. LB and RB change the window's outermost tab or page and put the cursor on it (in the kitchen and the shops, where the categories are the only tabs, they step the category); pushing Up from the first control of a pane goes up to the page's tabs. A text area or pane with more than fits scrolls with Up and Down when nothing in it can be selected, on every pad and the keyboard; a pane beside the list scrolls with the right stick, or, where there is no right stick, with LB held and the stick pushed (the chord reads the device the menus do not use, or the larger tilt when both navigate). The kitchen and shop categories move up and down as well as along, and A on the category already showing goes into the list; the Crafting page opens with the cursor on its categories. The pause menu's Resume can always be reached, and a villager's details scroll back up. The right stick scrolls the detail pane beside a menu list. In the Crafting screen, walking the tabs with the pad shows each tab. On the Neighbours page the right stick scrolls the selected villager's details (the footer says so); on a controller with no right stick hold LB and push the left stick. After A on a villager the cursor stays on the list. The kitchen window changes recipe category with LB and RB and shows a hint line at the foot. The pad can reach the Close button on every crafting list and in the shipping bin. In the Crafting and Help screens, Up from the top row moves to the menu tabs. At large text or on a small window the menu tabs wrap to two rows and the pad walks across both. In the backpack a gamepad reaches Throw away, Put on the ground and Inspect with left and right.
+
+## A generic game pad
+A pad the system sees only as a generic joystick (for example a DirectInput controller) has every action the Xbox pad has, on these buttons. The stick and the hat move; the Options controller page lists the buttons for both kinds of pad, shows your own buttons in the hints, and a rebind applies to every window.
+
+| Xbox control | Generic joystick | Actions |
+|---|---|---|
+| A | button 1 | Interact, confirm |
+| B | button 2 | Rotate, back |
+| X | button 3 | Use tool |
+| Y | button 4 | Inventory |
+| LB / RB | button 5 / 6 | Previous / next item on the bar, previous / next tab |
+| View / Menu | button 7 / 8 | Menu / pause |
+| Left / right stick click | button 9 / 10 | Rearrange / Journal |
+| LT | button 11 | Run (held) |
+| RT | button 12 | Next row |
+
+The chords are built the same way: look closer is button 11 + button 4 (LT+Y), peek row is button 5 + button 4 (LB+Y), call the dog is button 11 + button 2 (LT+B), and build mode is button 11 + button 12 held three seconds (LT+RT). A button number depends on the pad's layout; if yours numbers its buttons differently, rebind on the controller page.
 
 ## Build mode
 **B** (or both triggers held for three seconds) enters and leaves build mode: see [Farmhouse and Decorating](Farmhouse-and-Decorating).

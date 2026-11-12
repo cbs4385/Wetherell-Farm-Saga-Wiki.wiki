@@ -17,7 +17,7 @@ Press **M** (Select on a pad) for the game menu. It has eleven tabs; switch with
 | **Help** | Every tool and everyday topic (eating, chests, quality, trees, wild plants, quests, sleeping, shops, the village cat, pastures, cooking, mining, fishing, monsters, jars, flour and more), with a search box. The menu tour is here too ("Menu tour" in the pause menu). |
 
 ## The Journal
-- **Quests:** your active quests and what each still needs; completed ones are counted; quests that ran out of time are listed as Lapsed. The **Tracking** button switches a quest on or off the on-screen list.
+- **Quests:** your active quests and what each still needs (the Winding Key rows also carry the dream that points at each piece, until the piece is in hand); completed ones are counted; quests that ran out of time are listed as Lapsed. The **Tracking** button switches a quest on or off the on-screen list.
 - **Letters:** letters from neighbours and the town (the mailbox letters teach the early game).
 - **Help wanted:** the jobs posted on the village board.
 - Extra pages appear as you learn things: the wild places (the stones in the deep woods open on the nights of the full moon, the 15th to the 18th, from dusk until morning), and, with horror on, a page about the wood and the Keepers' rite, and a **Small clues** page ([Horror Setting](Horror-Setting)).
