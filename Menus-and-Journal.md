@@ -5,7 +5,7 @@ Press **M** (Select on a pad) for the game menu. It has eleven tabs; switch with
 | Tab | What it holds |
 |---|---|
 | **Skills** | Farming, Foraging, Mining, Fishing and Combat levels and perks ([Skills](Skills)). |
-| **Neighbors** | Everyone you have met, how well you get on (hearts out of 10), their birthday, whether you have talked today, where they are, and what they like to be given. Point at a heart row for the progress toward the next heart. |
+| **Neighbors** | Everyone you have met, how well you get on (hearts out of 10), their birthday, whether you have talked today, where they are, and what they like to be given. Point at a heart row for the progress toward the next heart. Every villager's page has the **Hints** button, also before you have met them (it then says there are no hints yet). |
 | **Calendar** | The days of the season with birthdays and festivals marked, and the moon ([Calendar](Calendar), [Festivals](Festivals)). |
 | **Map** | Wetherell and the places around it. |
 | **Journal** | Quests, Letters and Help wanted (below). |

@@ -28,7 +28,7 @@ Keyboard and mouse and gamepad both work for every screen. Every binding below c
 | Drop one of the selected item on the ground (Shift: the whole stack) | G | (Put on the ground button in the backpack) |
 | Call the dog | H | Hold LT, press B |
 
-**Holding an action button repeats it** after the animation: tilling, watering, chopping, mining, harvesting and the rest. (The rod and the hammer do not repeat.)
+**Holding an action button repeats it** after the animation: tilling, watering, chopping, mining, harvesting and the rest. (The rod and the hammer do not repeat.) Holding the interact button (E or A) to pick and gather repeats every 0.2 seconds (twice as fast as before 0.29.14). In a chest the D-pad walks the slots, as in the backpack; LB and RB no longer step through the slots and still switch the menu tabs.
 
 ## In menus and dialogue
 | Action | Keyboard and mouse | Gamepad |

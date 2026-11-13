@@ -2,6 +2,13 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.14
+
+- **Chests:** a chest sorts itself whenever something goes in or comes out.
+- **Chests:** LB and RB no longer step through the slots; the D-pad does, as in the backpack.
+- **Neighbours:** every villager's page has the Hints button, also before you have met them.
+- **Harvesting:** holding the interact button picks and gathers twice as fast.
+
 ## 0.29.13
 
 - **Pad:** one set of controls in every window: a generic game pad can reach every tab and button, read every text to its end, and step back out one layer at a time; the options list the controls for both kinds of pad.
