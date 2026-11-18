@@ -25,7 +25,7 @@ The first time the tiredness bar fills and the first time the health bar appears
 Your tools and carried things, twelve to a row. Pick a slot with the scroll wheel, **,** and **.**, the shoulder buttons or the number keys; then use it with the use button on whatever you face. Point at a slot to read what the item does (food shows the energy and health it restores; a cookbook shows what it teaches; fence and gates show how to place them).
 - A bigger backpack adds rows of twelve (the general store sells 24 and 36 slots, see [Upgrades](Upgrades)). The bar shows one row at a time; the row keys go to the next row and round to the first, and the small up/down buttons at the end of the bar move either way. The **peek** key (Z, or LB then Y on a pad) shows the next row for a look without moving what you hold.
 - **Rearranging:** drag a slot onto another with the mouse, or select an item and press the rearrange key (V), choose the new slot with the item-change keys or a number key, and put it down with the interact key. The turn key (R) cancels. The same move swaps two items or joins two stacks.
-- A burning torch shows a small bar over its slot with how much is left.
+- A cell that holds a torch has a warm, brighter background that fills from the bottom of the cell as high as the torch has left (in the item bar and in the backpack); only the torch in use burns down, any other torch in the backpack is whole. Since 0.29.15 there is no use bar over the first cell.
 - Food on its last fresh day carries a warning mark on its slot ([Storage and Spoilage](Storage-and-Spoilage)).
 
 ## Quests on screen

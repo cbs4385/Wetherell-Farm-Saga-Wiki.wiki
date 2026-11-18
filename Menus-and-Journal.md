@@ -5,7 +5,7 @@ Press **M** (Select on a pad) for the game menu. It has eleven tabs; switch with
 | Tab | What it holds |
 |---|---|
 | **Skills** | Farming, Foraging, Mining, Fishing and Combat levels and perks ([Skills](Skills)). |
-| **Neighbors** | Everyone you have met, how well you get on (hearts out of 10), their birthday, whether you have talked today, where they are, and what they like to be given. Point at a heart row for the progress toward the next heart. Every villager's page has the **Hints** button, also before you have met them (it then says there are no hints yet). |
+| **Neighbors** | Everyone you have met, how well you get on (hearts out of 10), their birthday, whether you have talked today, where they are, and what they like to be given. Point at a heart row for the progress toward the next heart. With a pad, down from the Neighbours tab lands on the first villager and A selects; Right from a villager's row goes to the **Hints** button and Left comes back to the chosen villager's row. Every villager's page has the **Hints** button, also before you have met them (it then says there are no hints yet). |
 | **Calendar** | The days of the season with birthdays and festivals marked, and the moon ([Calendar](Calendar), [Festivals](Festivals)). |
 | **Map** | Wetherell and the places around it. |
 | **Journal** | Quests, Letters and Help wanted (below). |
@@ -17,6 +17,7 @@ Press **M** (Select on a pad) for the game menu. It has eleven tabs; switch with
 | **Help** | Every tool and everyday topic (eating, chests, quality, trees, wild plants, quests, sleeping, shops, the village cat, pastures, cooking, mining, fishing, monsters, jars, flour and more), with a search box. The menu tour is here too ("Menu tour" in the pause menu). |
 
 ## The Journal
+- **Controls button:** every window has one (also H, or Y on a pad in Options, Pause and the shops); it opens a see-through guide to that window's controls ([Controls](Controls)); in the menu it also lists the page's own controls.
 - **Quests:** your active quests and what each still needs (the Winding Key rows also carry the dream that points at each piece, until the piece is in hand); completed ones are counted; quests that ran out of time are listed as Lapsed. The **Tracking** button switches a quest on or off the on-screen list.
 - **Letters:** letters from neighbours and the town (the mailbox letters teach the early game).
 - **Help wanted:** the jobs posted on the village board.

@@ -2,6 +2,15 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.15
+
+- **Controls guide:** the menu, Options, Pause, the backpack, chests, the shops, the shipping bin, upgrades, crafting, the town hall and the lift have a Controls button (also H, and Y on the pad except in the backpack and chests) that opens a see-through guide to the window's controls, with pad icons when a pad was the last thing you used.
+- **Pad:** game pads that show up as a generic joystick now work on the main menu and in every window; the game keeps pad input when its window loses focus; a resting stick no longer cancels a D-pad press.
+- **Neighbours:** the pad lands on the first villager, A selects, and the Hints button can be reached.
+- **Skills:** each skill is a row you can select, with the pad too, showing what it covers, the next level, what you can make and the professions.
+- **Shop:** the list keeps its row and scroll after buying or selling.
+- **Torch:** no use bar over the backpack; the cell holding a torch fills with a warm glow as high as the torch has left.
+
 ## 0.29.14
 
 - **Chests:** a chest sorts itself whenever something goes in or comes out.
