@@ -2,6 +2,13 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.16
+
+- **Collections:** a collection book on the Collections tab with six shelves, rewards on the way and a prize for a full shelf.
+- **Clock tower:** the dreams of the Winding Key pieces say to keep the goods in your pack and sleep; a keeper you offer them to says the same.
+- **Clock tower:** three hearts with Marcus are enough for the roof.
+- **Hints:** after a few days with no progress the tracker and the journal say what to do next.
+
 ## 0.29.15
 
 - **Controls guide:** the menu, Options, Pause, the backpack, chests, the shops, the shipping bin, upgrades, crafting, the town hall and the lift have a Controls button (also H, and Y on the pad except in the backpack and chests) that opens a see-through guide to the window's controls, with pad icons when a pad was the last thing you used.

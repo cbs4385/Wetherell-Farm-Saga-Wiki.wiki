@@ -10,7 +10,7 @@ Press **M** (Select on a pad) for the game menu. It has eleven tabs; switch with
 | **Map** | Wetherell and the places around it. |
 | **Journal** | Quests, Letters and Help wanted (below). |
 | **Crafting** | What you can make from what you carry and the recipes you know. Some need a workbench or the kitchen ([Recipes and Crafting](Recipes-and-Crafting)). |
-| **Collections** | A tally of what you have shipped and earned (items shipped for gold, the most shipped item), and what you have found, grown and made: crops, forage, fish, goods and dishes, resources; your **biggest catches** per fish (in cm) and the next fish-log reward. |
+| **Collections** | Since 0.29.16 the top of the tab is a **collection book** with six shelves: fish, crops, forage, goods, stone and ore, and dishes. Everything you have ever held, shipped or caught counts (a save you already had is credited the first time something enters your backpack or the page opens); an entry you have not found yet shows as a dark icon, "Not found yet". Each shelf pays at 25, 50, 75 and 100 percent full (gold, then a stack of something useful, then a prize and gold), and all six full pay another 1,500g; what does not fit in your pack goes to the mailbox. The fish shelf leaves out the fish that bite only at one content setting, so it can be filled at every setting. Below the book are the older lists under "Everything you have held", then: a tally of what you have shipped and earned (items shipped for gold, the most shipped item), and what you have found, grown and made: crops, forage, fish, goods and dishes, resources; your **biggest catches** per fish (in cm) and the next fish-log reward. |
 | **Memories** | Scenes you have seen play out. You can watch them again here; replays change nothing in your game. |
 | **Gossip** | Rare lines overheard from villagers are kept in this book. |
 | **Gazette** | The village newspaper: the weather, news from the farms and classified notices. |
@@ -18,6 +18,7 @@ Press **M** (Select on a pad) for the game menu. It has eleven tabs; switch with
 
 ## The Journal
 - **Controls button:** every window has one (also H, or Y on a pad in Options, Pause and the shops); it opens a see-through guide to that window's controls ([Controls](Controls)); in the menu it also lists the page's own controls.
+- **Next step:** after 4 game days in which nothing moved on the clock tower (no quest finished, no piece of the Winding Key or dream, no heart with the six keepers, nothing handed to a room), the quest tracker and the Journal show one line that names the next step: open the repair ledger, what a room still needs, Marcus's wood, the next Winding Key piece, and, once the clock is mended, the collection book shelf nearest its next reward. It goes away when something moves. Same at every horror setting.
 - **Quests:** your active quests and what each still needs (the Winding Key rows also carry the dream that points at each piece, until the piece is in hand); completed ones are counted; quests that ran out of time are listed as Lapsed. The **Tracking** button switches a quest on or off the on-screen list.
 - **Letters:** letters from neighbours and the town (the mailbox letters teach the early game).
 - **Help wanted:** the jobs posted on the village board.
