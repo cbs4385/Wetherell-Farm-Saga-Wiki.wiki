@@ -13,7 +13,7 @@ Monsters live in the [mine](Mining). You fight with the sword; there is no dodge
 - Monsters drop items; luck raises the chance a little ([Energy, Tiredness and Sleep](Energy-Tiredness-and-Sleep)).
 
 ## Health
-Health is a red bar with a heart at the bottom left, shown while you are hurt or underground. You start with 100. Only monsters take it. It comes back by eating (half of the food's energy value) and fully by sleeping in a bed.
+Health is a red bar with a heart at the bottom left, shown while you are hurt or underground. You start with 100. Only monsters take it. Since 0.29.17, when a hit takes your health from 30 percent or more to under 30 percent without knocking you out, a toast says "Your health is low. Back off, eat something, or head up: one more hit like that and you will be knocked out." It shows once each time your health crosses that line, at every horror setting. It comes back by eating (half of the food's energy value) and fully by sleeping in a bed.
 
 ## Being knocked out
 If your health runs out:

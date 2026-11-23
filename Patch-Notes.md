@@ -2,6 +2,12 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.17
+
+- **Villagers:** Dorian, Bram and Juno no longer say they have left, sent or made you something that never arrives.
+- **Mine:** a warning shows once when a hit takes your health low, before a knockout.
+- **Library:** the desk says whether a book is waiting, a borrowed book can go back, or nothing is set aside.
+
 ## 0.29.16
 
 - **Collections:** a collection book on the Collections tab with six shelves, rewards on the way and a prize for a full shelf.
