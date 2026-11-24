@@ -13,7 +13,7 @@ Open the board, pick a part and press **Give** beside what it needs, or **Donate
 | **The Harbor Bell** | 1 each of Carp, Sardine, Trout and Sea Bass | 600g, 50 Bait, +100 friendship with Felix, and Felix's scene |
 | **Weights and Mainspring** | 5 Copper Ore, 5 Iron Ore, 5 Coal, 2 Gold Ore, 1 Amethyst | 800g, a Furnace, +100 friendship with Bram |
 | **The Winding Key** | The six pieces of the key, from six keepers (below) | 700g, 3 Berry Tarts |
-| **The Dial Jewels** | 2 Gold Bar, 2 Wine, 1 Pumpkin Pie, 1 Emerald, 1 Ruby | 2,000g |
+| **The Dial Jewels** | 2 Gold Bar, 2 Wine, 1 Pumpkin Pie, 1 Emerald, 1 Ruby (since 0.29.18 the list says how: wine is a fruit set in a keg, ready in 4 days; a pumpkin pie is a pumpkin and 2 flour cooked in the kitchen, with flour milled from wheat) | 2,000g |
 | **Case and Roof** (Marcus) | Have **3 hearts with Marcus**, or finish his quest *Planks for the Roof* (bring him 10 wood, 160g and +50 friendship); either opens the roof (since 0.29.16 the hearts alone are enough). Then give 40 Wood and 30 Stone | 400g, +100 friendship with Marcus |
 
 All seven parts together pay 5,600g, then **The Clock Runs** adds 5,000g.

@@ -2,6 +2,11 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.18
+
+- **Library:** Ione's scene about the shells in the coast book says plainly that the shells are yours and shows a message when she hands them over.
+- **Clock tower:** the Dial Jewels list says how to make the wine (a fruit in a keg, four days) and the pumpkin pie (a pumpkin and flour, cooked in the kitchen).
+
 ## 0.29.17
 
 - **Villagers:** Dorian, Bram and Juno no longer say they have left, sent or made you something that never arrives.
