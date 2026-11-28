@@ -29,12 +29,13 @@ Your tools and carried things, twelve to a row. Pick a slot with the scroll whee
 - Food on its last fresh day carries a warning mark on its slot ([Storage and Spoilage](Storage-and-Spoilage)).
 
 ## Quests on screen
-The quests you are working on, and what each still needs, are listed at the top right. The **Tracking** button beside a quest in the Journal switches it on or off the list; Options can hide the list. See [Menus and Journal](Menus-and-Journal).
+The quests you are working on, and what each still needs, are listed at the top right. The **Tracking** button beside a quest in the Journal switches it on or off the list; Options can hide the list. See [Menus and Journal](Menus-and-Journal). Since 0.29.20 the tutorial's crafting row reads "Open crafting with C and craft an item" (the key you have bound), and Elara's Garden says where to look: dandelions in the village meadows or on the farm, wild garlic under the trees of the forest north of the village, both picked with the interact key.
 
 ## In the world
 - **Names under the mouse:** with the option on (default), a small label names whatever the mouse points at.
 - **The tool square:** where your tool will land. With **Aim the tool square with the mouse** on (default) it follows the mouse around you; off, it only follows the way you face.
 - **Hints:** the first days show tip cards above the item bar (till three tiles, plant three seeds, water, sleep, pick the ripe crop, ship it). **Skip tips** turns them off for good; they rest at night and return when your crops are ready. Options > Gameplay has **Tool tips and tutorial messages**.
+- **Words over heads:** a villager's passing remark, or your own thought, shows above the speaker in light bold letters with a dark outline and fades. Since 0.29.20 they are about a quarter smaller; the **UI size** option still scales them.
 - **Notices:** short messages (a gift, a catch, a quest step). A notice waits while a window is open.
 - **The Help tab** in the menu keeps every control and everyday topic to look up, with a search box; Options has the controls ([Controls](Controls)).
 

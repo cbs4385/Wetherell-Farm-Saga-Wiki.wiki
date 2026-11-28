@@ -2,6 +2,15 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.20
+
+- **Options:** a Graphics setting on the Display page (Normal or Low); Low is lighter on slower computers.
+- **Performance:** less drawing on clear days, and the frame rate follows the screen when VSync is off.
+- **Houses:** walking into a house no longer carries you over the front of the building before the screen fades.
+- **Speech:** the words over heads are smaller.
+- **Tutorial:** the crafting step names the key that opens crafting.
+- **Elara's Garden:** the list says where the dandelions and wild garlic grow.
+
 ## 0.29.19
 
 - **Clinic:** the scenes with Dr. Penn and Elara are shorter and say what they mean plainly.

@@ -16,7 +16,7 @@ You start with 500 gold, 270 energy (it can be upgraded at the clinic) and 100 h
 ## Your first week
 1. Read the mailbox letters; they teach the early game. Your tools hang on the rack in front of the farmhouse, east of the door (walk up and interact). Edmund left parsnip seeds on the dining table in the farmhouse: a packet with a bold, dark border lies on it, and the tip card tells you to take the seeds from the dining table. Tip cards above the item bar walk you through tilling three tiles, planting three seeds, watering, sleeping, picking the ripe crop and shipping it.
 2. Buy seeds at the general store (see [Seeds](Seeds) and [Crops](Crops)) and plant in tilled, watered soil.
-3. Forage the beach and woods each morning: new items appear daily ([Foraging](Foraging)).
+3. Forage the beach and woods each morning: new items appear daily ([Foraging](Foraging)). On a spring morning from day 2, Elara from the clinic knocks and may ask for **Elara's Garden**: 3 dandelions (village meadows or the farm) and 3 wild garlic (under the forest trees, north of the village), picked with the interact key; she pays 150g and friendship.
 4. Sell crops and goods in the shipping bin; it pays at day end.
 5. Meet the neighbours and learn their [gift tastes](Gift-Guide).
 6. Look at the [Clock Tower](Clock-Tower), your long project, and mark the [festivals](Festivals).

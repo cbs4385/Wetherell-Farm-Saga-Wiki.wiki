@@ -16,6 +16,7 @@ Open Options from the pause menu (Esc / Start) or the main menu. Settings are sa
 | Resolution | 1280 x 720 (at least 640 x 360) |
 | Fullscreen | On |
 | VSync | On |
+| Graphics | Normal. **Low (faster)** (since 0.29.20) is lighter on slower computers: plainer lighting, the swaying plants and flickering lights hold still and rain, snow and other weather draw half as many particles; what you can see and how dark it is stay the same. With VSync off the frame rate is capped at the screen's refresh rate (60 when it is not known), and at 30 on Low. |
 | UI size | 1.0 (0.75 to 1.5) |
 | Status bar see-through | 0.2 (0 solid to 0.6) |
 | Language | English |
