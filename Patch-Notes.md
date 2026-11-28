@@ -2,6 +2,11 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.19
+
+- **Clinic:** the scenes with Dr. Penn and Elara are shorter and say what they mean plainly.
+- **Clinic:** the last scene you can overhear between Dr. Penn and Elara now plays after the one before it.
+
 ## 0.29.18
 
 - **Library:** Ione's scene about the shells in the coast book says plainly that the shells are yours and shows a message when she hands them over.
