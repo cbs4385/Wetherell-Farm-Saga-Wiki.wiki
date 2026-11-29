@@ -7,7 +7,7 @@
 | <img src="images/item-resource-acorn.png" width="32" alt=""> | Acorn | Plant it on bare grass on your farm and it grows into a tree in about five days. | 4 | - | - | - |
 | <img src="images/item-gem-amethyst.png" width="32" alt=""> | Amethyst | A purple gem from the deep mine. It goes into the Old Meetinghouse, or into jewelry. | 75 | - | - | - |
 | <img src="images/item-gem-aquamarine.png" width="32" alt=""> | Aquamarine | A sea-blue gem from the deep mine. It goes into the Old Meetinghouse, or into jewelry. | 110 | - | - | - |
-| <img src="images/item-resource-bait.png" width="32" alt=""> | Bait | Used up on a cast: fish bite sooner. | 1 | 5 | - | fish |
+| <img src="images/item-resource-bait.png" width="32" alt=""> | Bait | Used up on a cast: fish bite sooner. Crafted from any fish. | 1 | 5 | - | fish |
 | <img src="images/item-resource-bat-wing.png" width="32" alt=""> | Bat Wing | Leathery and light. | 14 | - | - | - |
 | <img src="images/item-resource-ice.png" width="32" alt=""> | Block of Ice | Put it in an icebox to keep it cold for a week. | 5 | 30 | - | general |
 | <img src="images/item-resource-bone.png" width="32" alt=""> | Bone Fragment | Old and brittle. | 25 | - | - | - |

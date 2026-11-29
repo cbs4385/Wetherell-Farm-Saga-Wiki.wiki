@@ -29,7 +29,7 @@ Your tools and carried things, twelve to a row. Pick a slot with the scroll whee
 - Food on its last fresh day carries a warning mark on its slot ([Storage and Spoilage](Storage-and-Spoilage)).
 
 ## Quests on screen
-The quests you are working on, and what each still needs, are listed at the top right. The **Tracking** button beside a quest in the Journal switches it on or off the list; Options can hide the list. See [Menus and Journal](Menus-and-Journal). Since 0.29.20 the tutorial's crafting row reads "Open crafting with C and craft an item" (the key you have bound), and Elara's Garden says where to look: dandelions in the village meadows or on the farm, wild garlic under the trees of the forest north of the village, both picked with the interact key.
+The quests you are working on, and what each still needs, are listed at the top right. Since 0.29.21, once you carry everything a hand-over asks for, that line stays on the list marked " - ready, talk to" and the full name of the villager who gets it (for example "- ready, talk to Felix Hartwell"), instead of vanishing and leaving only the quest's title. The **Tracking** button beside a quest in the Journal switches it on or off the list; Options can hide the list. See [Menus and Journal](Menus-and-Journal). Since 0.29.20 the tutorial's crafting row reads "Open crafting with C and craft an item" (the key you have bound), and Elara's Garden says where to look: dandelions in the village meadows or on the farm, wild garlic under the trees of the forest north of the village, both picked with the interact key.
 
 ## In the world
 - **Names under the mouse:** with the option on (default), a small label names whatever the mouse points at.

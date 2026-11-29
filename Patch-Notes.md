@@ -2,6 +2,11 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.21
+
+- **Quests:** once you carry what a villager asked for, the tracker and the journal still say who to bring it to.
+- **Felix's bait:** the request says bait is crafted from any fish, four from one.
+
 ## 0.29.20
 
 - **Options:** a Graphics setting on the Display page (Normal or Low); Low is lighter on slower computers.
