@@ -2,6 +2,10 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 0.29.22
+
+- **Birds:** the birdsong comes and goes, with a quiet half-minute between songs.
+
 ## 0.29.21
 
 - **Quests:** once you carry what a villager asked for, the tracker and the journal still say who to bring it to.
