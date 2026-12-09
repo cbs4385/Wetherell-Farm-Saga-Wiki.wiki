@@ -28,6 +28,10 @@ Your tools and carried things, twelve to a row. Pick a slot with the scroll whee
 - A cell that holds a torch has a warm, brighter background that fills from the bottom of the cell as high as the torch has left (in the item bar and in the backpack); only the torch in use burns down, any other torch in the backpack is whole. Since 0.29.15 there is no use bar over the first cell.
 - Food on its last fresh day carries a warning mark on its slot ([Storage and Spoilage](Storage-and-Spoilage)).
 
+## The goal line and arrow (since 1.1.0)
+- **Goal line:** once the first tips are over, a line under the status bar names the next thing to do (for example "Next: Talk to Tilda"). Options > Gameplay switches it off.
+- **Goal arrow:** an arrow at the edge of the screen points toward the place the goal names, and the map page marks it. By default only in the first week; Options can set Always or Off. It is not shown for a goal at the farm while you are on the farm or inside the house or a farm building, nor when no way is known (the mine).
+
 ## Quests on screen
 The quests you are working on, and what each still needs, are listed at the top right. Since 0.29.21, once you carry everything a hand-over asks for, that line stays on the list marked " - ready, talk to" and the full name of the villager who gets it (for example "- ready, talk to Felix Hartwell"), instead of vanishing and leaving only the quest's title. The **Tracking** button beside a quest in the Journal switches it on or off the list; Options can hide the list. See [Menus and Journal](Menus-and-Journal). Since 0.29.20 the tutorial's crafting row reads "Open crafting with C and craft an item" (the key you have bound), and Elara's Garden says where to look: dandelions in the village meadows or on the farm, wild garlic under the trees of the forest north of the village, both picked with the interact key.
 

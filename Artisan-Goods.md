@@ -1,6 +1,6 @@
 # Artisan Goods
 
-60 items. Prices are in gold; "Sold in" lists the shops that stock the item.
+62 items. Prices are in gold; "Sold in" lists the shops that stock the item.
 
 |  | Item | Description | Sells for | Buy price | Energy | Sold in |
 |---|---|---|---|---|---|---|
@@ -33,9 +33,11 @@
 | <img src="images/item-artisan-goat-cheese.png" width="32" alt=""> | Goat Cheese | Soft, tangy and a little proud of itself. | 420 | - | 70 | - |
 | <img src="images/item-product-goat-milk.png" width="32" alt=""> | Goat Milk | Goat Milk, fresh from the farm. | 225 | - | - | - |
 | <img src="images/item-artisan-gravy.png" width="32" alt=""> | Gravy | Stock thickened with flour and stirred until smooth and glossy. | 195 | - | - | - |
+| <img src="images/item-artisan-healing-tonic.png" width="32" alt=""> | Healing Tonic | Mushroom and bat wing, steeped bitter. It mends far more than a meal does. | 60 | - | 10 | - |
 | <img src="images/item-artisan-broth.png" width="32" alt=""> | Hearty Broth | A rich broth simmered slow with an onion. The start of a stew or a gravy. | 135 | - | - | - |
 | <img src="images/item-artisan-jam.png" width="32" alt=""> | Jam | Fruit preserved in a jar. Good to eat, or to sell. | 160 | - | 50 | - |
 | <img src="images/item-artisan-juice.png" width="32" alt=""> | Juice | Pressed from vegetables in a keg. | 150 | - | 45 | - |
+| <img src="images/item-artisan-maple-syrup.png" width="32" alt=""> | Maple Syrup | A whole afternoon of boiling in one jar. Dark, sweet and good on almost anything. | 150 | - | 30 | - |
 | <img src="images/item-product-milk.png" width="32" alt=""> | Milk | Milk, fresh from the farm. | 125 | - | - | - |
 | <img src="images/item-alt-mushroom-steak.png" width="32" alt=""> | Mushroom Steak | A thick slab of a great field mushroom, seasoned and pressed. Cook it within a day or two. | 70 | 180 | - | general, merchant |
 | <img src="images/item-artisan-pickled-fish.png" width="32" alt=""> | Pickled Fish | Fish kept in a jar with vinegar and salt. Good to eat, or to sell. | 140 | - | 45 | - |

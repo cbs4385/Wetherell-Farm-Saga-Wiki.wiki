@@ -48,6 +48,7 @@ Shops with many items group their stock into tabs (for example Seeds, Saplings, 
 | <img src="images/item-machine-root-cellar.png" width="24" alt=""> | Root Cellar | 400 |
 | <img src="images/item-machine-dining-table.png" width="24" alt=""> | Round Dining Table | 150 |
 | <img src="images/item-boat-rowboat.png" width="24" alt=""> | Rowboat | 600 |
+| <img src="images/item-machine-sap-pail.png" width="24" alt=""> | Sap Pail | 150 |
 | <img src="images/item-finish-floor-pine.png" width="24" alt=""> | Scrubbed Pine Flooring | 140 |
 | <img src="images/item-machine-smoker.png" width="24" alt=""> | Smoker | 600 |
 | <img src="images/item-machine-clock.png" width="24" alt=""> | Tall Clock | 200 |
@@ -156,6 +157,7 @@ Shops with many items group their stock into tabs (for example Seeds, Saplings, 
 | <img src="images/item-cookbook-sandwich-board.png" width="24" alt=""> | The Sandwich Board | 400 |
 | <img src="images/item-cookbook-soup-pot.png" width="24" alt=""> | The Soup Pot | 500 |
 | <img src="images/item-cookbook-sweet-course.png" width="24" alt=""> | The Sweet Course | 600 |
+| <img src="images/item-cookbook-wild-kitchen.png" width="24" alt=""> | The Wild Kitchen | 400 |
 | <img src="images/item-alt-tofu.png" width="24" alt=""> | Tofu | 120 |
 | <img src="images/item-seed-tomato.png" width="24" alt=""> | Tomato Seeds | 50 |
 | <img src="images/item-machine-wardrobe.png" width="24" alt=""> | Wardrobe | 260 |
@@ -249,6 +251,7 @@ Shops with many items group their stock into tabs (for example Seeds, Saplings, 
 | <img src="images/item-food-cornbread.png" width="24" alt=""> | Cornbread | 255 |
 | <img src="images/item-food-custard-pie.png" width="24" alt=""> | Custard Pie | 1120 |
 | <img src="images/item-food-egg-sandwich.png" width="24" alt=""> | Egg Sandwich | 480 |
+| <img src="images/item-food-elderflower-cordial.png" width="24" alt=""> | Elderflower Cordial | 390 |
 | <img src="images/item-food-farmhouse-breakfast.png" width="24" alt=""> | Farmhouse Breakfast | 600 |
 | <img src="images/item-food-fish-cakes.png" width="24" alt=""> | Fish Cakes | 285 |
 | <img src="images/item-food-fish-chowder.png" width="24" alt=""> | Fish Chowder | 690 |
@@ -269,7 +272,10 @@ Shops with many items group their stock into tabs (for example Seeds, Saplings, 
 | <img src="images/item-food-jam-toast.png" width="24" alt=""> | Jam Toast | 450 |
 | <img src="images/item-food-lasagna.png" width="24" alt=""> | Lasagna | 1360 |
 | <img src="images/item-food-mac-and-cheese.png" width="24" alt=""> | Macaroni Cheese | 1225 |
+| <img src="images/item-food-maple-johnnycake.png" width="24" alt=""> | Maple Johnnycake | 390 |
 | <img src="images/item-food-mashed-potato.png" width="24" alt=""> | Mashed Potatoes | 300 |
+| <img src="images/item-food-mint-tea.png" width="24" alt=""> | Mint Tea | 165 |
+| <img src="images/item-food-mushroom-soup.png" width="24" alt=""> | Mushroom Soup | 315 |
 | <img src="images/item-food-noodle-soup.png" width="24" alt=""> | Noodle Soup | 465 |
 | <img src="images/item-food-omelette.png" width="24" alt=""> | Omelette | 315 |
 | <img src="images/item-food-orchard-pie.png" width="24" alt=""> | Orchard Pie | 885 |

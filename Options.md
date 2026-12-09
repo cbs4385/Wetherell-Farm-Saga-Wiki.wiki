@@ -50,6 +50,8 @@ Open Options from the pause menu (Esc / Start) or the main menu. Settings are sa
 | Day length | Normal (about 17 minutes). Long about 24, Short about 12, Very long about 45. Can be changed at any time. |
 | Aim the tool square with the mouse | On |
 | List quests on screen | On |
+| Show the next thing to do under the top bar (since 1.1.0) | On |
+| Arrow toward the next goal (since 1.1.0) | First week only (or Always, Off) |
 | Tool tips and tutorial messages | On |
 | Name things under the mouse | On |
 | The cat may break small things when left alone | On |

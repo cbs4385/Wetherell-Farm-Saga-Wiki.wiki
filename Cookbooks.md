@@ -1,6 +1,6 @@
 # Cookbooks
 
-11 items. Prices are in gold; "Sold in" lists the shops that stock the item.
+12 items. Prices are in gold; "Sold in" lists the shops that stock the item.
 
 |  | Item | Description | Sells for | Buy price | Energy | Sold in |
 |---|---|---|---|---|---|---|
@@ -15,3 +15,4 @@
 | <img src="images/item-cookbook-sandwich-board.png" width="32" alt=""> | The Sandwich Board | Everything that goes between two slices of bread, and how to bake the rolls. | 100 | 400 | - | general |
 | <img src="images/item-cookbook-soup-pot.png" width="32" alt=""> | The Soup Pot | Soups, chowders and stews for cold evenings, and fish cakes for what is left over. | 120 | 500 | - | general |
 | <img src="images/item-cookbook-sweet-course.png" width="32" alt=""> | The Sweet Course | Pies, tarts, crumbles and cakes, with a ribbon marking the page for custard. | 150 | 600 | - | general |
+| <img src="images/item-cookbook-wild-kitchen.png" width="32" alt=""> | The Wild Kitchen | A slim book for walkers and sugarers: a griddle cake, a tea, a cordial and a soup, all from what grows wild. | 100 | 400 | - | general |

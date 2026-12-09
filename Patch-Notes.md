@@ -2,6 +2,32 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 1.1.0
+
+- **Blossom Day:** you pick a partner (one heart) or dance alone, then lead the dance or dance freely; twelve villagers have lines for it.
+- **Harvest Fair:** up to three entries, scored by item and display, with a scorecard; the year's theme comes by letter.
+- **Lantern Feast:** from 17:00 you bring a dish, sit beside a villager and make a lantern wish; the lantern comes back on Spring 1.
+- **Tidewatch:** a target fish is named for the year, you choose to fish for numbers or for the prize fish, and the board is a live race.
+- **Festivals:** the rivals grow stronger each year, and the journal keeps your placings and best scores with keepsakes for a first place, a top dance or a loved dish.
+- **Animals:** each animal has trust and a temperament, a favorite treat (one a day), finer products after grazing and a find to bring you now and then.
+- **Herd page:** the journal lists each animal's hearts, temperament and favorite; a trusted animal adds to a Harvest Fair entry, and Tilda writes after your first animal.
+- **Mine:** monsters notice only what they see or hear, and their dens are off the road down.
+- **Mine finds:** sealed vugs, strongboxes and cold springs wait in pockets, monster drops have recipes, the Help Wanted board posts a weekly mine order, and first reaching floors 10, 20, 30 and 40 earns a reward.
+- **Help Wanted board:** jobs name who asks and why, ask for what your farm can make, pay more for quality and add a little friendship.
+- **Season order:** pick one of three, fill it in parts, and the village builds a project you can see.
+- **Village standing:** a rank, letters and keepsakes, and a journal page for them.
+- **Foraging:** the weather brings up a flush of one kind in one named place, and foraging levels give perks you can feel.
+- **Maple syrup:** sap pails, syrup and four dishes made from wild things.
+- **Wild notes:** a journal section for what you have found, with keepsakes.
+- **Goal line:** a line under the top bar names the next thing to do; switch it off in Options.
+- **Goal arrow:** an arrow at the edge of the screen points toward the next goal in the first week, and the map marks the place; set it in Options.
+- **Neighbors page:** says what each villager does and where to find them, and Tilda introduces the neighbours on your first walk.
+- **Help and tips:** shorter text in the Help, the tool box and the tips, with a More fold for the rest.
+- **Wild plants:** nine kinds that never grew back now do, and a picked flush plant's sprout goes with the flush.
+- **Lists:** scrolling lists, including crafting, keep their rows clear of the scrollbar.
+- **Mine screens:** the cold spring picture, the lantern icon and the collection book lists no longer overlap, and the menu's gold follows rewards.
+- **Village jetty:** the upright rail is one cell wide.
+
 ## 0.29.22
 
 - **Birds:** the birdsong comes and goes, with a quiet half-minute between songs.

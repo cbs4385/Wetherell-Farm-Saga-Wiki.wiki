@@ -1,6 +1,6 @@
 # Furniture
 
-51 items. Prices are in gold; "Sold in" lists the shops that stock the item.
+58 items. Prices are in gold; "Sold in" lists the shops that stock the item.
 
 |  | Item | Description | Sells for | Buy price | Energy | Sold in |
 |---|---|---|---|---|---|---|
@@ -26,6 +26,7 @@
 | <img src="images/item-machine-lamp.png" width="32" alt=""> | Floor Lamp | A warm light for the evenings. Set it down with the use key; pick it up again with the interact key. | 22 | 90 | - | carpenter, general, merchant, kiosk |
 | <img src="images/item-machine-vase.png" width="32" alt=""> | Flower Vase | Yellow flowers in a blue vase. Set it down with the use key; pick it up again with the interact key. | 10 | 40 | - | carpenter, general, merchant, market, kiosk |
 | <img src="images/item-machine-frost-star.png" width="32" alt=""> | Frost Star | A golden star for a shelf or a tree. A decoration for the Lantern Feast season. | 28 | 110 | - | festival, merchant |
+| <img src="images/item-machine-gathering-basket.png" width="32" alt=""> | Gathering Basket | A willow basket Dorian wove at Willowbend, for a forager's door. Set it down with the use key; pick it up again with the interact key. | - | - | - | - |
 | <img src="images/item-machine-gourd-lantern.png" width="32" alt=""> | Gourd Lantern | A carved gourd with a candle in it. A decoration for the Harvest Fair season. | 30 | 120 | - | festival, merchant |
 | <img src="images/item-machine-sacks.png" width="32" alt=""> | Grain Sacks | A stack of grain sacks from the farm. Set them down with the use key; pick them up again with the interact key. | 5 | - | - | - |
 | <img src="images/item-machine-harvest-candle.png" width="32" alt=""> | Harvest Candle | A candle on a little dish. A decoration for the Harvest Fair season. | 20 | 80 | - | festival, merchant |
@@ -41,15 +42,21 @@
 | <img src="images/item-machine-mirror.png" width="32" alt=""> | Mirror | The farmhouse mirror, where you choose how you look. It goes back into the farmhouse and nowhere else. | 5 | - | - | - |
 | <img src="images/item-machine-painting.png" width="32" alt=""> | Painting on an Easel | Green hills under a blue sky. Set it down with the use key; pick it up again with the interact key. | 30 | 120 | - | carpenter, general, merchant, market, cart |
 | <img src="images/item-machine-plant.png" width="32" alt=""> | Potted Plant | Something green for the corner of a room. Set it down with the use key; pick it up again with the interact key. | 11 | 45 | - | carpenter, general, merchant, market |
+| <img src="images/item-machine-pressed-flower-frame.png" width="32" alt=""> | Pressed Flower Frame | Wild flowers pressed flat in Dorian's notebook and framed under glass. Set it down with the use key; pick it up again with the interact key. | - | - | - | - |
 | <img src="images/item-keepsake-river-lantern.png" width="32" alt=""> | River Lantern | A small tin lantern with a piece of riverglass in it. It glows green, and has not needed oil since Oriel gave it to you. | - | - | - | - |
 | <img src="images/item-machine-dining-table.png" width="32" alt=""> | Round Dining Table | A small table with a cloth and a candle. Set it down with the use key; pick it up again with the interact key. | 37 | 150 | - | carpenter, general, merchant |
 | <img src="images/item-boat-rowboat.png" width="32" alt=""> | Rowboat | A flat-bottomed rowboat from the carpenter's yard. Set it down in the water beside a bank with the use key, then walk up and use it to climb in, sit down and row. The bow points the way you go. It goes on water only; the same key brings you ashore. You can fish from it as from a bank, and it stays where you leave it. Lift it with the builder's mallet. | 150 | 600 | - | carpenter |
 | <img src="images/item-machine-gift-stack.png" width="32" alt=""> | Stack of Presents | Wrapped presents, tied with ribbon. A decoration for the Lantern Feast season. | 35 | 140 | - | festival, merchant |
 | <img src="images/item-machine-stove.png" width="32" alt=""> | Stove | The farmhouse stove. It goes back into the farmhouse and nowhere else, and you cook on it. | 5 | - | - | - |
+| <img src="images/item-machine-sugarhouse-model.png" width="32" alt=""> | Sugarhouse Model | A little sugarhouse Dorian carved from a maple branch, for twenty wild kinds found. Set it down with the use key; pick it up again with the interact key. | - | - | - | - |
 | <img src="images/item-machine-clock.png" width="32" alt=""> | Tall Clock | It keeps good time, more or less. Set it down with the use key; pick it up again with the interact key. | 50 | 200 | - | carpenter, general, merchant |
 | <img src="images/item-prop-anvil.png" width="32" alt=""> | Tiny Anvil | A tiny iron anvil for a desk. It doesn't do anything. It's the most important tool Juno owns. | - | - | - | - |
 | <img src="images/item-prop-drawing.png" width="32" alt=""> | Tiny Drawing | A torn notebook page with a small, smug mushroom. | - | - | - | - |
+| <img src="images/item-machine-village-clock-model.png" width="32" alt=""> | Tower Clock Model | A small model of the tower clock, from the village, for nine orders filled. It keeps time near enough. Set it down with the use key; pick it up again with the interact key. | - | - | - | - |
 | <img src="images/item-machine-trash-bin.png" width="32" alt=""> | Trash Bin | The farmhouse bin, for throwing things away. It goes back into the farmhouse and nowhere else. | 5 | - | - | - |
+| <img src="images/item-machine-village-pennant.png" width="32" alt=""> | Village Pennant | A red-and-cream pennant, sewn by the village for a good neighbor. Set it down with the use key; pick it up again with the interact key. | - | - | - | - |
+| <img src="images/item-machine-village-planter.png" width="32" alt=""> | Village Planter | A planter made from the offcuts of five village projects. Set it down with the use key; pick it up again with the interact key. | - | - | - | - |
+| <img src="images/item-machine-warden-keepsake.png" width="32" alt=""> | Warden Keepsake | The Warden's core on a wooden stand, proof of the fortieth floor. Set it down with the use key; pick it up again with the interact key. | 200 | - | - | - |
 | <img src="images/item-machine-wardrobe.png" width="32" alt=""> | Wardrobe | Two doors and plenty of room. Set it down with the use key; pick it up again with the interact key. | 65 | 260 | - | carpenter, general, merchant |
 | <img src="images/item-machine-wheelbarrow.png" width="32" alt=""> | Wheelbarrow | A farm wheelbarrow. Set it down with the use key; pick it up again with the interact key. | 5 | - | - | - |
 | <img src="images/item-machine-wind-clock.png" width="32" alt=""> | Wind-up Clock | A sturdy little clock with a loud tick. Wind it mornings and it keeps decent time. Set it down with the use key; pick it up again with the interact key. | 5 | 300 | - | yard |

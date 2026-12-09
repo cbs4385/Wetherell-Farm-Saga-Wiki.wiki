@@ -1,5 +1,7 @@
 # Animals
 
+Trust, treats, finds and quality are on [Farming](Farming).
+
 6 items. Prices are in gold; "Sold in" lists the shops that stock the item. Cows are drawn larger than before (0.29.13) and their moo is no louder than the other animals'. An animal bought at the general store is not put in your backpack: Tilda brings it to the farm at 17:30 in an Animal Crate (at dawn if you sleep before then), into a coop or barn of its kind if you have one, otherwise beside its shut door; interact with the crate to let the animals out. A house holds 4 animals ([Farming](Farming)).
 
 |  | Item | Description | Sells for | Buy price | Energy | Sold in |

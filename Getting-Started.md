@@ -1,6 +1,6 @@
 # Getting Started
 
-You arrive by boat out of the fog at the beach dock and walk the village with Tilda, who runs the general store. A welcome supper follows on Spring 3.
+You arrive by boat out of the fog at the beach dock and walk the village with Tilda, who runs the general store and (since 1.1.0) introduces all eleven neighbours by name and trade on the way. A goal line and an arrow point the way in the first days ([Interface and HUD](Interface-and-HUD)). A welcome supper follows on Spring 3.
 
 ## The daily loop
 Wake, check the weather and your energy, do farm chores (till, plant, water, harvest, feed animals), optionally forage, mine, fish or visit neighbours, sell goods, then sleep. A day runs 06:00 to 06:00 and lasts about 17 real minutes at the normal length (the Options offer longer and shorter days). The game autosaves each night.
@@ -23,6 +23,8 @@ You start with 500 gold, 270 energy (it can be upgraded at the clinic) and 100 h
 7. Furnish the house when you like ([Farmhouse and Decorating](Farmhouse-and-Decorating)).
 
 ## Controls and comfort
+Since 1.1.0 Help topics and tips open with one short line; the detail is under **More**.
+
 Keyboard and mouse and gamepad (Steam Deck friendly) work for every screen, with full rebinding. **Look closer:** press **K** (or **LT+Y** on a gamepad) to open a window on the item you hold or point at, from the hotbar, the backpack, chests and placed machines; a button in the backpack does the same. It lists the recipes the item goes into, Help Wanted requests, Clock Tower bundles and the shops that sell it (shops show the buy price only). A recipe you have not learned yet shows as **?**. Both keys can be rebound in Options. The default keys are on [Controls](Controls) and every option on [Options](Options). **Holding an action button repeats it.** The dialogue box keeps one size; your answers are a column of buttons at its right. At large text or on a small window the game menu tabs wrap to two rows, and the pad walks across both. In the backpack a gamepad reaches Throw away, Put on the ground and Inspect with left and right. In the Crafting and Help screens, Up from the top row moves to the menu tabs. Options include text size, a colourblind palette, reduced flashes, dialogue speed, a high-contrast theme, a dyslexia-friendly font, the [horror intensity](Horror-Setting) and **Food spoils** (on by default; see [Storage and Spoilage](Storage-and-Spoilage)).
 
 On a **new game**, after you pick a save slot, a screen asks how much horror you want (Off, Mild or Full, nothing preselected); you can change it later in Options.

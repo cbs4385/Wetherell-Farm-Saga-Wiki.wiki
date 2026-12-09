@@ -1,6 +1,6 @@
 # Machines
 
-18 items. Prices are in gold; "Sold in" lists the shops that stock the item.
+19 items. Prices are in gold; "Sold in" lists the shops that stock the item.
 
 |  | Item | Description | Sells for | Buy price | Energy | Sold in |
 |---|---|---|---|---|---|---|
@@ -18,6 +18,7 @@
 | <img src="images/item-machine-sprinkler2.png" width="32" alt=""> | Quality Sprinkler | Waters the 24 tiles around it every night. A spare can be sold at the shipping bin or the general store, or used in place of an iron bar to craft a Gold Sprinkler. | 80 | - | - | - |
 | <img src="images/item-machine-refrigerator.png" width="32" alt=""> | Refrigerator | A tall cream cabinet that stays cold on its own. Food kept in it lasts six times as long. | 750 | 3000 | - | carpenter, merchant |
 | <img src="images/item-machine-root-cellar.png" width="32" alt=""> | Root Cellar | A cool cellar dug into the ground. Crops and forage kept in it last twice as long. Holds a great deal. | 100 | 400 | - | carpenter |
+| <img src="images/item-machine-sap-pail.png" width="32" alt=""> | Sap Pail | Set it beside a standing tree. From Winter 15 to Spring 14 it fills with maple sap by itself: one after a day, one more each day, up to three. Use it to empty it. | 37 | 150 | - | carpenter |
 | <img src="images/item-machine-scarecrow.png" width="32" alt=""> | Scarecrow | Keeps crows away from crops within eight tiles. | - | - | - | - |
 | <img src="images/item-machine-smoker.png" width="32" alt=""> | Smoker | A smoker and drying rack. Hold a fish and use it; come back in a few hours. | 150 | 600 | - | carpenter |
 | <img src="images/item-machine-sprinkler1.png" width="32" alt=""> | Sprinkler | Waters all eight tiles next to it every night. A spare can be sold at the shipping bin or the general store, or used in place of a copper bar to craft a Quality Sprinkler. | 30 | - | - | - |

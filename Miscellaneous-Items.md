@@ -1,6 +1,6 @@
 # Miscellaneous Items
 
-87 items. Prices are in gold; "Sold in" lists the shops that stock the item.
+89 items. Prices are in gold; "Sold in" lists the shops that stock the item.
 
 |  | Item | Description | Sells for | Buy price | Energy | Sold in |
 |---|---|---|---|---|---|---|
@@ -40,6 +40,7 @@
 | <img src="images/item-prop-journal.png" width="32" alt=""> | Harriet Dunmore's Journal | The librarian before Ione's mother kept it. The leather has gone soft at the corners and a ribbon marks the last page. | - | - | - | - |
 | <img src="images/item-prop-ribbon.png" width="32" alt=""> | Harvest Fair Ribbon | Pinned to your hat by Tilda, in front of the whole village. | - | - | - | - |
 | <img src="images/item-finish-floor-honey.png" width="32" alt=""> | Honey Boards Flooring | Warm honey planks. Use it on a room of the farmhouse to lay the floor. | 15 | 60 | - | carpenter, merchant |
+| <img src="images/item-trinket-hush-charm.png" width="32" alt=""> | Hush Charm | Bat wing twisted onto a cord. While you carry it, the monsters of the mine must be much closer to see or hear you. The Cavern Warden pays it no heed. | 10 | - | - | - |
 | <img src="images/item-prop-almanac.png" width="32" alt=""> | Ione's Almanac | A well-thumbed almanac Ione set aside for a friend. | - | - | - | - |
 | <img src="images/item-prop-fieldguide.png" width="32" alt=""> | Ione's Field Guide | A pocket guide to the plants of the valley, set aside for a keen forager. | - | - | - | - |
 | <img src="images/item-prop-book.png" width="32" alt=""> | Ione's Slim Book | A very short, very good book that Ione set aside for you. | - | - | - | - |
@@ -50,6 +51,7 @@
 | <img src="images/item-prop-note.png" width="32" alt=""> | Kind Note | A folded note tied with a red ribbon. | - | - | - | - |
 | <img src="images/item-prop-ledger.png" width="32" alt=""> | Ledger | A ledger with a red cloth cover and a brass corner. Every column is neat. | - | - | - | - |
 | <img src="images/item-book-little-women.png" width="32" alt=""> | Little Women | By Louisa May Alcott. Lent by the library from its old shelves; bring it back when you have read it. | - | - | - | - |
+| <img src="images/item-trinket-miners-lamp.png" width="32" alt=""> | Miner's Lamp | A lamp framed in bone with an ember at its heart. Carried in the mine, it gives a small light of its own, and a burning torch lights half as far again. | 80 | - | - | - |
 | <img src="images/item-book-moby-dick.png" width="32" alt=""> | Moby-Dick; or, The Whale | By Herman Melville. Lent by the library from its old shelves; bring it back when you have read it. | - | - | - | - |
 | <img src="images/item-prop-oar.png" width="32" alt=""> | Oar | A single oar with a blue-painted blade. | - | - | - | - |
 | <img src="images/item-prop-salve.png" width="32" alt=""> | Odalys's Salve | A tin of green balm for farmers' hands. Take it daily. | - | - | 20 | - |

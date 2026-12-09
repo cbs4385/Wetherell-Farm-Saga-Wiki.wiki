@@ -2,7 +2,7 @@
 
 Ingredients come from your pack and nearby chests. Many recipes unlock with a skill level or a cookbook. Cooking happens in the farmhouse kitchen; machines work in world time and show a ready badge.
 
-- **Learning:** you start knowing about three quarters of the dishes; the rest come from the eleven cookbooks (eight are sold at the general store, three turn up elsewhere; [Cookbooks](Cookbooks)) and from story moments. The cookbook has tabs by category.
+- **Learning:** you start knowing about three quarters of the dishes; the rest come from the twelve cookbooks (nine are sold at the general store, three turn up elsewhere; [Cookbooks](Cookbooks)) and from story moments. The cookbook has tabs by category.
 - **Stations:** stove, oven, prep board, butter churn and smoker each have their own recipes. Every dish takes time; ovens, stocks and smoking work unattended and are collected later.
 - **"Any" ingredients:** "any fish" takes every fish, "any sea fish" and "any pond fish" their own waters, and the same for the other "any" ingredients. Quality never stops an ingredient being used.
 - **Running out:** when the supplies for a recipe run out, crafting stops and says so.
@@ -33,13 +33,17 @@ Ingredients come from your pack and nearby chests. Many recipes unlock with a sk
 | <img src="images/item-machine-freezer.png" width="24" alt=""> | Freezer | 8 x Iron Bar; 2 x Gold Bar | 180 | - | 1000g |
 | <img src="images/item-machine-furnace.png" width="24" alt=""> | Furnace | 30 x Stone; 10 x Wood | 90 | - | - |
 | <img src="images/item-machine-sprinkler3.png" width="24" alt=""> | Gold Sprinkler | 1 x Gold Bar; 1 x any of (Quality Sprinkler, Iron Bar) | 60 | Farming 8 | 200g |
+| <img src="images/item-artisan-healing-tonic.png" width="24" alt=""> | Healing Tonic | 1 x Bat Wing; 1 x Mushroom | 15 | - | 60g |
+| <img src="images/item-trinket-hush-charm.png" width="24" alt=""> | Hush Charm | 2 x Bat Wing; 6 x Fiber | 30 | - | 10g |
 | <img src="images/item-machine-icebox.png" width="24" alt=""> | Icebox | 30 x Wood; 2 x Copper Bar | 90 | - | 150g |
 | <img src="images/item-machine-keg.png" width="24" alt=""> | Keg | 30 x Wood; 10 x Stone; 10 x Fiber | 90 | - | - |
 | <img src="images/item-compost-quality.png" width="24" alt=""> | Leaf Compost | 3 x Spoiled Food | 15 | - | 10g |
+| <img src="images/item-trinket-miners-lamp.png" width="24" alt=""> | Miner's Lamp | 2 x Copper Bar; 2 x Bone Fragment; 1 x Ember | 60 | - | 80g |
 | <img src="images/item-machine-plant.png" width="24" alt=""> | Potted Plant | 1 x Broken Pot; 2 x Wood | 30 | - | 11g |
 | <img src="images/item-machine-prep-board.png" width="24" alt=""> | Prep Board | 15 x Wood | 60 | - | 37g |
 | <img src="images/item-machine-jar.png" width="24" alt=""> | Preserves Jar | 20 x Wood; 10 x Stone | 60 | - | - |
 | <img src="images/item-fertilizer-quality.png" width="24" alt=""> | Quality Fertilizer x2 | 8 x Fiber; 2 x Stone | 20 | Farming 1 | 20g |
+| <img src="images/item-fertilizer-quality.png" width="24" alt=""> | Quality Fertilizer | 4 x Slime | 20 | - | 20g |
 | <img src="images/item-machine-sprinkler2.png" width="24" alt=""> | Quality Sprinkler | 1 x Iron Bar; 1 x any of (Sprinkler, Copper Bar) | 45 | Farming 5 | 80g |
 | <img src="images/item-machine-refrigerator.png" width="24" alt=""> | Refrigerator | 5 x Iron Bar; 5 x Copper Bar; 1 x Gold Bar | 180 | - | 750g |
 | <img src="images/item-compost-yield.png" width="24" alt=""> | Rich Compost | 3 x Spoiled Food | 15 | - | 10g |
@@ -47,6 +51,7 @@ Ingredients come from your pack and nearby chests. Many recipes unlock with a sk
 | <img src="images/item-boat-rowboat.png" width="24" alt=""> | Rowboat | 60 x Wood; 20 x Fiber | 240 | - | 150g |
 | <img src="images/item-jewelry-ruby-pendant.png" width="24" alt=""> | Ruby Pendant | 1 x Ruby; 1 x Iron Bar | 60 | Mining 3 | 355g |
 | <img src="images/item-jewelry-ruby-ring.png" width="24" alt=""> | Ruby Ring | 1 x Ruby; 1 x Gold Bar | 90 | Mining 5 | 640g |
+| <img src="images/item-machine-sap-pail.png" width="24" alt=""> | Sap Pail | 15 x Wood; 1 x Copper Bar | 45 | Foraging 2 | 37g |
 | <img src="images/item-machine-scarecrow.png" width="24" alt=""> | Scarecrow | 30 x Wood; 20 x Fiber | 60 | - | - |
 | <img src="images/item-machine-smoker.png" width="24" alt=""> | Smoker | 30 x Stone; 20 x Wood; 1 x Coal | 120 | - | 150g |
 | <img src="images/item-fertilizer-speed.png" width="24" alt=""> | Speed-Gro x2 | 12 x Fiber; 4 x Wood | 20 | Farming 3 | 30g |
@@ -54,6 +59,7 @@ Ingredients come from your pack and nearby chests. Many recipes unlock with a sk
 | <img src="images/item-jewelry-topaz-pendant.png" width="24" alt=""> | Topaz Pendant | 1 x Topaz; 1 x Iron Bar | 60 | Mining 3 | 250g |
 | <img src="images/item-jewelry-topaz-ring.png" width="24" alt=""> | Topaz Ring | 1 x Topaz; 1 x Gold Bar | 90 | Mining 5 | 430g |
 | <img src="images/item-resource-torch.png" width="24" alt=""> | Torch x2 | 2 x Wood | 10 | - | 5g |
+| <img src="images/item-machine-warden-keepsake.png" width="24" alt=""> | Warden Keepsake | 1 x Warden Core; 10 x Wood | 90 | - | 200g |
 | <img src="images/item-machine-rug.png" width="24" alt=""> | Woven Rug | 2 x any of (Rabbit Wool, Wool); 4 x Fiber | 60 | - | 20g |
 
 ## Kitchen
@@ -76,6 +82,7 @@ Ingredients come from your pack and nearby chests. Many recipes unlock with a sk
 | <img src="images/item-artisan-cornmeal.png" width="24" alt=""> | Cornmeal x2 | 1 x Corn | 30 | - | 45g |
 | <img src="images/item-food-custard-pie.png" width="24" alt=""> | Custard Pie | 1 x Pie Crust; 1 x any of (Milk, Goat Milk); 1 x any of (Egg, Duck Egg) | 60 | Farming 5 | 745g |
 | <img src="images/item-pet-dog-food.png" width="24" alt=""> | Dog Food x2 | 2 x Flour; 1 x any of (Egg, Duck Egg) | 20 | - | 10g |
+| <img src="images/item-food-elderflower-cordial.png" width="24" alt=""> | Elderflower Cordial | 1 x Elderflower; 1 x Maple Syrup | 15 | Foraging 2 | 260g |
 | <img src="images/item-food-farmhouse-breakfast.png" width="24" alt=""> | Farmhouse Breakfast | 2 x any of (Egg, Duck Egg); 1 x any of (Mushroom Steak, Bean Sausage, Tofu, Beef, Pork, Whole Chicken); 1 x Bread | 20 | - | 400g |
 | <img src="images/item-food-fish-cakes.png" width="24" alt=""> | Fish Cakes | 1 x any of (Sardine, Anchovy, Herring, Mackerel, Flounder, Sea Bass, Pufferfish, Eel, Octopus, Squid, Lanternfish, Cuttlefish, Stingray, Tuna, Carp, Perch, Bream, Trout, Catfish, Pike, Glass Minnow, Sturgeon, Midnight Carp, Ghost Perch, Black Bass, Starfin, Moonfish, Mirror Carp, Glimmer Trout, Lily Koi, Dusk Char, Pearl Sturgeon, Pale Lakefish, Hollow Eel, Bellwater Carp, Moonlit Mackerel, Pearl Flounder, Pale Sea Bass, Moonlit Trout, Pearl Carp, Silver Pike, Halibut, Atlantic Cod, Bluefin Tuna, Blue Marlin, Blacktip Shark, Manta Ray, Swordfish, Oarfish, Opah, Monkfish); 1 x Potato; 1 x Flour | 20 | Fishing 2 | 190g |
 | <img src="images/item-food-fish-chowder.png" width="24" alt=""> | Fish Chowder | 1 x Fish Stock; 1 x Potato; 1 x any of (Milk, Goat Milk) | 60 | Fishing 3 | 460g |
@@ -100,7 +107,11 @@ Ingredients come from your pack and nearby chests. Many recipes unlock with a sk
 | <img src="images/item-food-jam-toast.png" width="24" alt=""> | Jam Toast | 1 x Bread; 1 x any of (Jam, Strawberry Jam, Raspberry Jam, Dandelion Jam) | 10 | - | 300g |
 | <img src="images/item-food-lasagna.png" width="24" alt=""> | Lasagna | 1 x any of (Fresh Pasta, Dried Pasta); 1 x Tomato Sauce; 1 x Cheese; 1 x White Sauce | 60 | Farming 4 | 905g |
 | <img src="images/item-food-mac-and-cheese.png" width="24" alt=""> | Macaroni Cheese | 1 x any of (Fresh Pasta, Dried Pasta); 1 x Cheese Sauce | 30 | Farming 3 | 815g |
+| <img src="images/item-food-maple-johnnycake.png" width="24" alt=""> | Maple Johnnycake | 1 x Cornmeal; 1 x Maple Syrup | 20 | - | 260g |
+| <img src="images/item-artisan-maple-syrup.png" width="24" alt=""> | Maple Syrup | 4 x Maple Sap | 120 | - | 150g |
 | <img src="images/item-food-mashed-potato.png" width="24" alt=""> | Mashed Potatoes | 2 x Potato | 30 | - | 200g |
+| <img src="images/item-food-mint-tea.png" width="24" alt=""> | Mint Tea | 1 x River Mint | 10 | Foraging 1 | 110g |
+| <img src="images/item-food-mushroom-soup.png" width="24" alt=""> | Mushroom Soup | 1 x Mushroom; 1 x Wild Garlic | 60 | Foraging 3 | 210g |
 | <img src="images/item-food-noodle-soup.png" width="24" alt=""> | Noodle Soup | 1 x any of (Fresh Pasta, Dried Pasta); 1 x Vegetable Stock | 30 | - | 310g |
 | <img src="images/item-food-omelette.png" width="24" alt=""> | Omelette | 2 x any of (Egg, Duck Egg) | 15 | - | 210g |
 | <img src="images/item-food-orchard-pie.png" width="24" alt=""> | Orchard Pie | 1 x Pie Crust; 2 x any of (Apple, Peach, Cherry, Blueberry, Raspberry, Gooseberry, Blackberry, Wild Raspberry, Elderberry) | 60 | Farming 4 | 590g |

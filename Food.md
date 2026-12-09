@@ -1,6 +1,6 @@
 # Food and Cooking
 
-66 items. Prices are in gold; "Sold in" lists the shops that stock the item.
+70 items. Prices are in gold; "Sold in" lists the shops that stock the item.
 
 |  | Item | Description | Sells for | Buy price | Energy | Sold in |
 |---|---|---|---|---|---|---|
@@ -19,6 +19,7 @@
 | <img src="images/item-food-cornbread.png" width="32" alt=""> | Cornbread | Golden, crumbly and a little sweet. | 170 | 255 | 55 | saloon |
 | <img src="images/item-food-custard-pie.png" width="32" alt=""> | Custard Pie | A pastry shell of sweet set custard, a dusting of nutmeg on top. | 745 | 1120 | 130 | saloon |
 | <img src="images/item-food-egg-sandwich.png" width="32" alt=""> | Egg Sandwich | Chopped egg on soft bread. A picnic in your pocket. | 320 | 480 | 85 | saloon |
+| <img src="images/item-food-elderflower-cordial.png" width="32" alt=""> | Elderflower Cordial | Elderflower and maple syrup, bottled. For the rest of the day, running does not tire you. | 260 | 390 | 40 | saloon |
 | <img src="images/item-food-farmhouse-breakfast.png" width="32" alt=""> | Farmhouse Breakfast | Eggs, toast and something hearty on the side. Now the day can start. | 400 | 600 | 150 | saloon |
 | <img src="images/item-food-fish-cakes.png" width="32" alt=""> | Fish Cakes | Fish and mashed potato, shaped and fried crisp. | 190 | 285 | 90 | saloon |
 | <img src="images/item-food-fish-chowder.png" width="32" alt=""> | Fish Chowder | Fish, potato and milk, thick enough to stand a spoon in. | 460 | 690 | 110 | saloon |
@@ -41,8 +42,11 @@
 | <img src="images/item-food-jam-toast.png" width="32" alt=""> | Jam Toast | A slice of bread with a good spoonful of jam. | 300 | 450 | 60 | saloon |
 | <img src="images/item-food-lasagna.png" width="32" alt=""> | Lasagna | Layer on layer of pasta, sauce and cheese, baked golden. | 905 | 1360 | 150 | saloon |
 | <img src="images/item-food-mac-and-cheese.png" width="32" alt=""> | Macaroni Cheese | Pasta in cheese sauce, baked until the top crackles. | 815 | 1225 | 130 | saloon |
+| <img src="images/item-food-maple-johnnycake.png" width="32" alt=""> | Maple Johnnycake | A cornmeal griddle cake with maple syrup poured over while it is hot. | 260 | 390 | 75 | saloon |
 | <img src="images/item-food-mashed-potato.png" width="32" alt=""> | Mashed Potatoes | Warm and filling. | 200 | 300 | 55 | saloon |
+| <img src="images/item-food-mint-tea.png" width="32" alt=""> | Mint Tea | River mint steeped in hot water. Puts a spring in your step for the rest of the day. | 110 | 165 | 30 | saloon |
 | <img src="images/item-food-mulled-cider.png" width="32" alt=""> | Mulled Cider | Hot, sweet and a little sharp. A Lantern Feast treat. | 50 | 80 | 60 | festival, merchant |
+| <img src="images/item-food-mushroom-soup.png" width="32" alt=""> | Mushroom Soup | Wild mushrooms and wild garlic, simmered slow. Brings a little luck for the rest of the day. | 210 | 315 | 70 | saloon |
 | <img src="images/item-food-noodle-soup.png" width="32" alt=""> | Noodle Soup | Noodles in hot vegetable stock. Good for a cold, or a cold day. | 310 | 465 | 80 | saloon |
 | <img src="images/item-food-omelette.png" width="32" alt=""> | Omelette | Two eggs and a hot pan. | 210 | 315 | 50 | saloon |
 | <img src="images/item-food-orchard-pie.png" width="32" alt=""> | Orchard Pie | A deep pie of whatever the trees and canes gave this week. | 590 | 885 | 120 | saloon |
