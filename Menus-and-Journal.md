@@ -24,7 +24,7 @@ Press **M** (Select on a pad) for the game menu. It has eleven tabs; switch with
 - **Help wanted:** the jobs posted on the village board.
 - Extra pages appear as you learn things: the wild places (the stones in the deep woods open on the nights of the full moon, the 15th to the 18th, from dusk until morning), and, with horror on, a page about the wood and the Keepers' rite, and a **Small clues** page ([Horror Setting](Horror-Setting)).
 - Since 1.1.0 there are four more pages, each there once it has something to show: **Festival records** ([Festivals](Festivals)), **The herd** (each animal's hearts, temperament, favorite, finds and days; [Farming](Farming)), **The village** (your standing and what it has built) and **Wild notes** ([Foraging](Foraging)).
-- At large text the journal tabs wrap to two rows.
+- At large text the journal tabs wrap to two rows. Since 1.2.0 the backpack pictures keep their size at large text, and the menu pages make room for long text.
 
 ## The Help Wanted board
 The village board posts jobs: **Bring N x item** for a gold reward ("(any kind)" accepts any member of a group), each with a number of days left (a job on its last day says "last day"). **Accept** a job, then **Deliver** the items. A request for a group (jam, eggs, milk, wool, pickles, cheese) takes any member: see [Clock Tower](Clock-Tower).
@@ -44,6 +44,9 @@ At the start of a season the board offers up to three large orders; **take on on
 | 9 | A pillar of the village | Tower Clock Model |
 
 A higher standing asks for more (each step adds half the first amount) and opens some orders.
+
+### Villagers' own requests
+Some villagers ask for things by letter or on the board. Since 1.2.0 there are new ones from [Elara](Elara-Finch), [Felix](Felix-Hartwell), [Ione](Ione-Fairweather) and [Dr. Penn](Dr-Odalys-Penn). A few older requests pay less than the goods would sell for, and now say they are a favor (some of Tilda's, Elara's wool and Oriel's riverglass).
 
 ## Talking to a villager
 Press interact facing someone. After a chat you can **Keep chatting**, **Do something together** (tell a joke, give a compliment, ask for advice, tease them gently), **Sell something**, **Talk about a book you read**, **What do you like?** (they tell you what they love, like and would rather not be given), or hand over what a request asked for. Gifts: see [Gift Guide](Gift-Guide). The chat options can be turned off in [Options](Options).

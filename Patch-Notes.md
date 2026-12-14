@@ -2,6 +2,25 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 1.2.0
+
+- **Art:** terrain, buildings, trees, crops, animals, monsters, furniture, items and portraits are redrawn in one pixel-art style.
+- **Cellar:** Edmund's key opens a cellar door beside the farmhouse.
+- **Rain:** rain and storms have new recorded sound.
+- **Controller:** a new option lets the D-pad move the tool square (off by default).
+- **Requests:** Elara, Felix, Ione and Dr. Penn have new ones.
+- **Scenes:** Felix holds a contest night on the beach, and Dr. Penn has a long shift that needs a hand.
+- **Felix:** more everyday lines.
+- **Newcomers:** those who reach the village later in a game have far more to say.
+- **Promises:** villagers no longer offer some things they never hand over.
+- **Favors:** some requests with small pay now say they are favors.
+- **Bookshelves:** one you set down can be read like the ones in the house.
+- **Journal:** Edmund's journal is no longer lost when his bookcase is moved.
+- **Library:** the door stays open for the evening scenes held there.
+- **Villagers:** on their daily rounds they now show the quest "!", pause after a talk and dress for the evening.
+- **Large text:** backpack pictures keep their size, and menu pages make room for long text.
+- **Options:** the Language choice is gone while the game is in English only.
+
 ## 1.1.0
 
 - **Blossom Day:** you pick a partner (one heart) or dance alone, then lead the dance or dance freely; twelve villagers have lines for it.

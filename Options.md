@@ -1,6 +1,6 @@
 # Options
 
-Open Options from the pause menu (Esc / Start) or the main menu. Settings are saved on your computer and apply to every save. Pages: Sound, Display, Accessibility, Dialogue and text, Gameplay, Content and language, Keyboard and mouse, Controller. Use the tab keys (Q / E, LB / RB) to change page.
+Open Options from the pause menu (Esc / Start) or the main menu. Settings are saved on your computer and apply to every save. Pages: Sound, Display, Accessibility, Dialogue and text, Gameplay, Keyboard and mouse, Controller, Content and language. Use the tab keys (Q / E, LB / RB) to change page.
 
 ## Sound
 | Option | Default |
@@ -19,7 +19,6 @@ Open Options from the pause menu (Esc / Start) or the main menu. Settings are sa
 | Graphics | Normal. **Low (faster)** (since 0.29.20) is lighter on slower computers: plainer lighting, the swaying plants and flickering lights hold still and rain, snow and other weather draw half as many particles; what you can see and how dark it is stay the same. With VSync off the frame rate is capped at the screen's refresh rate (60 when it is not known), and at 30 on Low. |
 | UI size | 1.0 (0.75 to 1.5) |
 | Status bar see-through | 0.2 (0 solid to 0.6) |
-| Language | English |
 
 ## Accessibility
 | Option | What it does |
@@ -29,7 +28,6 @@ Open Options from the pause menu (Esc / Start) or the main menu. Settings are sa
 | Color-blind colors | Bars and warnings use colours that stay apart for red-green colour blindness. |
 | High contrast | Black panels, white text and bright accents on every screen. |
 | Reduce flashes and flicker | No lightning flashes. |
-| Intense lightning (full horror) | Brighter, more frequent, double flashes in storms. Full horror only; Reduce flashes switches it off. Off by default. |
 
 ## Dialogue and text
 | Option | Default |
@@ -57,10 +55,10 @@ Open Options from the pause menu (Esc / Start) or the main menu. Settings are sa
 | The cat may break small things when left alone | On |
 
 ## Content and language
-**Horror intensity:** Off, Mild or Full (default Full). On a new game you choose it on its own screen first. See [Horror Setting](Horror-Setting). There is also a **Content notes** section.
+**Horror intensity:** Off, Mild or Full (default Full). On a new game you choose it on its own screen first. See [Horror Setting](Horror-Setting). **Intense lightning (full horror)**, off by default, gives brighter, more frequent, double flashes in storms (Full horror only; Reduce flashes switches it off). There is also a **Content notes** button. The game is in English only, so there is no language row.
 
 ## Keyboard and mouse, Controller
-Every action is listed, new ones included (Drop, Discard, Call the dog), and a controller action with no default button shows as none until bound. The pad can reach Close, and Back and the category list, from every Options page. The tables of actions with a Primary and a Secondary key (Actions, Walking, Item slots, Menus); click a key, then press the new one (Esc or a wait cancels). The controller page does the same for buttons, including the chords for build mode, peek row and look closer, and has a switch for what walks the farmer (left stick or D-pad, default stick) and a **Menu navigation** row for what moves through menus (D-pad and stick, D-pad or Left stick; the default since 0.29.13 is D-pad and stick, and a settings file from before is moved to Both once). The options list the controls for the Xbox layout and for a generic game pad, with a **Controller type** choice (Xbox style or Generic joystick) between them. Defaults are in [Controls](Controls).
+Every action is listed, new ones included (Drop, Discard, Call the dog), and a controller action with no default button shows as none until bound. The pad can reach Close, and Back and the category list, from every Options page. The tables of actions with a Primary and a Secondary key (Actions, Walking, Item slots, Menus); click a key, then press the new one (Esc or a wait cancels). The controller page does the same for buttons, including the chords for build mode, peek row and look closer, and has a switch for what walks the farmer (left stick or D-pad, default stick), **D-pad moves the tool square** (off by default: each press moves the square one step around you and the left stick walks) and a **Menu navigation** row for what moves through menus (D-pad and stick, D-pad or Left stick; the default since 0.29.13 is D-pad and stick, and a settings file from before is moved to Both once). The options list the controls for the Xbox layout and for a generic game pad, with a **Controller type** choice (Xbox style or Generic joystick) between them. Defaults are in [Controls](Controls).
 
 ## Saves
 The game autosaves each night, and a toast ("Autosaved.") and a small save icon show whenever the game saves. If you quit the game or go back to the title screen with changes not yet saved, it asks: Save and quit, Quit without saving, or Cancel (Cancel is the default). **Save Game** in the pause menu saves at once. A new game asks you to choose a save slot first; an occupied slot asks before it overwrites, and deleting a save asks too ("It cannot be brought back"). When started from Steam you may choose to save to Steam Cloud or to this computer only.

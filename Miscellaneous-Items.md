@@ -1,6 +1,6 @@
 # Miscellaneous Items
 
-89 items. Prices are in gold; "Sold in" lists the shops that stock the item.
+90 items. Prices are in gold; "Sold in" lists the shops that stock the item.
 
 |  | Item | Description | Sells for | Buy price | Energy | Sold in |
 |---|---|---|---|---|---|---|
@@ -26,6 +26,7 @@
 | <img src="images/item-prop-notebook.png" width="32" alt=""> | Dorian's Notebook | A small, worn notebook held shut with a red band. Four hundred and twelve mushrooms, drawn. | - | - | - | - |
 | <img src="images/item-salvage-drowned-hat.png" width="32" alt=""> | Drowned Hat | A sodden hat. Its owner left it in a hurry, or on purpose. | 35 | - | - | - |
 | <img src="images/item-prop-edmundhoe.png" width="32" alt=""> | Edmund's Hoe | A plain hoe with a split socket, left at the forge door the week before Edmund died. No note. | - | - | - | - |
+| <img src="images/item-keepsake-edmund-key.png" width="32" alt=""> | Edmund's Key | An old iron key on a loop of string. It opens the farmhouse door, and the cellar door beside it. | - | - | - | - |
 | <img src="images/item-keepsake-edmund-watch.png" width="32" alt=""> | Edmund's Pocket Watch | A battered brass watch that runs two minutes slow. The back is worn smooth where a thumb rested. | - | - | - | - |
 | <img src="images/item-prop-survey.png" width="32" alt=""> | Edmund's Survey | A survey of the lower workings of the mine, copied fair in a careful hand and tied with a bootlace. It is lent from the library desk. | - | - | - | - |
 | <img src="images/item-prop-placeslist.png" width="32" alt=""> | Elara's List | A neat paper of thirteen places, with a doodled boat in one corner. | - | - | - | - |

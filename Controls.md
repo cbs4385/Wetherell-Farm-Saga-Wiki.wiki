@@ -6,6 +6,7 @@ Keyboard and mouse and gamepad both work for every screen. Every binding below c
 | Action | Keyboard and mouse | Gamepad |
 |---|---|---|
 | Walk | W A S D or the arrow keys | Left stick or D-pad (an Options switch picks which; the default is the stick) |
+| Move the tool square by D-pad (off until switched on in Options, Controller) | the mouse aims it | D-pad, one tile a press; the left stick walks |
 | Run (hold) | Left Shift | LT |
 | Use the item you hold (till, water, swing, cast, eat, place) | Left mouse button or X | X |
 | Interact (talk, open, pick up, sleep, pick a ripe crop) | E or right mouse button | A |
