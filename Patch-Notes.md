@@ -2,6 +2,11 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 1.2.1
+
+- **Shadows:** outdoors, things cast shadows that move with the sun through the day.
+- **Options:** shadows can be switched off under Display.
+
 ## 1.2.0
 
 - **Art:** terrain, buildings, trees, crops, animals, monsters, furniture, items and portraits are redrawn in one pixel-art style.
