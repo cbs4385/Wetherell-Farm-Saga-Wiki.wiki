@@ -1,6 +1,6 @@
 # Forage
 
-Pick wild plants with the interact key; most grow back 4 nights later. Since 1.1.0 nine kinds that never grew back now do (dandelion, wild garlic, raspberry, elderflower, hazelnut, mushroom, blackberry, snowdrop, winter root).
+Pick wild plants with the interact key; most grow back 4 nights later. Until then a named sprout ("Dandelion sprout" and so on) stands where the plant was; hover it to see what is growing back. Since 1.2.2 one swing of the scythe, at any tool tier, clears a sprout (it drops nothing and does not grow back). Since 1.1.0 nine kinds that never grew back now do (dandelion, wild garlic, raspberry, elderflower, hazelnut, mushroom, blackberry, snowdrop, winter root).
 
 ## Flushes (since 1.1.0)
 Some mornings a toast says one wild kind is up in plenty in one named place (an open map with a name of its own; never a rare find). The weather decides which kinds: storms throw up seashells or clams; other weather flushes about one day in three. On your first visit that day up to 8 more of the kind stand there, and what you pick of it there is one quality step better. Extras you leave are gone when the place next grows.

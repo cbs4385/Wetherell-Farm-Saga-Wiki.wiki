@@ -2,6 +2,10 @@
 
 Player-facing changes from version 0.27.0 on.
 
+## 1.2.2
+
+- **Wild plants:** the sprout a picked plant leaves can be cleared with the scythe.
+
 ## 1.2.1
 
 - **Shadows:** outdoors, things cast shadows that move with the sun through the day.

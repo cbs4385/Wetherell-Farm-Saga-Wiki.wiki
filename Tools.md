@@ -10,7 +10,7 @@
 | <img src="images/item-tool-sword-gold.png" width="32" alt=""> | Gold Blade | The best edge in Wetherell. | - | 5000 | - | blacksmith |
 | <img src="images/item-tool-hoe.png" width="32" alt=""> | Hoe | Tills soil so seeds can be planted. | - | - | - | - |
 | <img src="images/item-tool-pickaxe.png" width="32" alt=""> | Pickaxe | Breaks rocks. | - | - | - | - |
-| <img src="images/item-tool-scythe.png" width="32" alt=""> | Scythe | Cuts grass and weeds. | - | - | - | - |
+| <img src="images/item-tool-scythe.png" width="32" alt=""> | Scythe | Cuts grass and weeds. Since 1.2.2 it also clears the sprout a picked wild plant leaves behind. | - | - | - | - |
 | <img src="images/item-tool-sword-steel.png" width="32" alt=""> | Steel Sword | A keen blade. | - | 1200 | - | blacksmith |
 | <img src="images/item-tool-sword.png" width="32" alt=""> | Sword | A plain blade. Use it to fight. | - | - | - | - |
 | <img src="images/item-tool-wateringcan.png" width="32" alt=""> | Watering Can | Waters tilled soil. | - | - | - | - |
